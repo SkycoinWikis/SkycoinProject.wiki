@@ -1,4 +1,4 @@
-![SkycoinProject](../../Wiki/blob/master/headers/skycoin.png?raw=true)
+![SkycoinProject](../../Images/blob/master/headers/skycoin.png?raw=true)
 
 # Welcome to the SkycoinProject wiki!
 Here you can find all you have to know about the Projects and Products of the SkycoinProject.
