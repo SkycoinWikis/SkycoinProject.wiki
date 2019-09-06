@@ -7,13 +7,13 @@
 **Software**\
 [CX & Libraries](../../CX/wiki)\
 [Skycoin & CoinHours](../../Skycoin/wiki)\
-[Fiber](../../Fiber/wiki)\
+Fiber
 [Skywire](../../Skywire/wiki)
 
 ***
 **Hardware**\
 [Skyminer](../../Skyminer/wiki)\
-[Wallet](../../Hardware-Wallet/wiki)\
+[Wallet](../../HardwareWallet/wiki)\
 Wallet Dev Kit\
 [Antennas](../../Antennas/wiki)
 ***
