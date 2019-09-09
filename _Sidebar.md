@@ -19,6 +19,7 @@ Wallet Dev Kit\
 ***
 **Other Projects**\
 Workshops
+[Captain SKY - Comics](./captain-sky)
 ***
 [**Media**](#media)
 ***
