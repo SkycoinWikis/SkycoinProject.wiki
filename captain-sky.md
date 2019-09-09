@@ -4,7 +4,7 @@
 #  Captain SKY - Comics
 
 Here you can find a collection of all the Captain SKY - Comics.\
-Isidore Mbuma aka Bumsee started these and hopefully will continue.\
+**Isidore Mbuma** aka **Bumsee** started these and hopefully will continue.\
 Check out his [Twitter](https://twitter.com/isidore_mbuma)
 
 ## #1 Captain SKY
