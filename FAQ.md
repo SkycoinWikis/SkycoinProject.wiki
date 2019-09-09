@@ -5,4 +5,4 @@
 
 # FAQ
 
-In the future we will list FAQs here. For now the best way to get your questions answered is in this Telegram Groupt: [Skycoin FAQ](https://t.me/SkyFAQ)
+In the future we will list FAQs here. For now the best way to get your questions answered is in this Telegram Group: [Skycoin FAQ](https://t.me/SkyFAQ)
