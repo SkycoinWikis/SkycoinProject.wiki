@@ -9,6 +9,7 @@
 [Skycoin & CoinHours](../../Skycoin/wiki)\
 Fiber\
 [Skywire](../../Skywire/wiki)
+[CXO](../../CXO/wiki)
 
 ***
 **Hardware**\
