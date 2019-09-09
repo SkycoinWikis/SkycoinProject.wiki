@@ -47,7 +47,7 @@ It is time to leave ISPs as a relic of the past. Customers routinely have their 
 
 ### Skyminer
 
-> text about Skyminer and link to the wiki site.
+A Skyminer is the backbone of Skywire. Each Skyminer, consisting of at least one node helps to develop and grow the meshnet. A Skyminer can be the official Skyminer from the [Store](link to the store) or any other Desktop PC or Single Board Computer running the Skywire-Software.
 
 [To the Skyminer wiki ->](../../Skyminer/wiki)
 
