@@ -8,7 +8,7 @@
 [CX & Libraries](../../CX/wiki)\
 [Skycoin & CoinHours](../../Skycoin/wiki)\
 Fiber\
-[Skywire](../../Skywire/wiki)
+[Skywire](../../Skywire/wiki)\
 [CXO](../../CXO/wiki)
 
 ***
