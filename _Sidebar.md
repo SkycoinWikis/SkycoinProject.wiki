@@ -18,8 +18,9 @@ Wallet Dev Kit\
 [Antennas](../../Antennas/wiki)
 ***
 **Other Projects**\
-Workshops
 [Captain SKY - Comics](./captain-sky)
+***
+**Workshops**
 ***
 [**Media**](#media)
 ***
