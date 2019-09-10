@@ -29,4 +29,6 @@ Wallet Dev Kit\
 ***
 [**Social Networks**](./#social-networks)
 ***
+[**Store**](https://store.skycoin.com/password)
+***
 [**Organisation & Contact**](./#organisation-&-contact)
