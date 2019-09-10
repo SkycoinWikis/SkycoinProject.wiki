@@ -30,6 +30,9 @@ CX is Skycoin’s feature-rich programming language. It is designed to address t
 
 ### Skycoin & CoinHours
 
+<details>
+<summary>What is Skycoin & CoinHours?</summary>
+<img src="https://www.skycoin.com/static/media/ecosystem.9ce09fbb.svg">
 > Text about Skycoin the coin and the listed topics, and links to the specific wiki site
 
 * Wallet
@@ -37,6 +40,7 @@ CX is Skycoin’s feature-rich programming language. It is designed to address t
 * Consensus
 * CoinHours & CoinHourBank
 * Listings
+</details>
 
 [To the Skycoin wiki ->](../../Skycoin/wiki)
 
