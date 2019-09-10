@@ -20,7 +20,11 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 
 ### CX & Libraries
 
+<details>
+<summary>What is CX?</summary>
+<img src="https://www.skycoin.com/static/media/CX.e566825b.svg">
 CX is Skycoin’s feature-rich programming language. It is designed to address the growing needs of Skycoin’s ambitious ecosystem of projects that can’t be satisfied with any other available languages.
+</details>
 
 [To the CX wiki ->](../../CX/wiki)
 
