@@ -10,7 +10,7 @@
 Fiber\
 [Skywire](../../Skywire/wiki)\
 [CXO](../../CXO/wiki)\
-dmsg
+[dmsg](../../dmsg/wiki)
 ***
 **Hardware**\
 [Skyminer](../../Skyminer/wiki)\
