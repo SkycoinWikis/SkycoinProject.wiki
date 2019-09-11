@@ -56,6 +56,24 @@ It is time to leave ISPs as a relic of the past. Customers routinely have their 
 
 [To the Skywire wiki ->](../../Skywire/wiki)
 
+### CXO
+
+<details>
+<summary>What is CXO?</summary>
+> Text about CXO
+</details>
+
+[To the CXO wiki ->](../../CXO/wiki)
+
+### dmsg
+
+<details>
+<summary>What is dmsg?</summary>
+> Text about dmsg
+</details>
+
+[To the dmsg wiki ->](../../dmsg/wiki)
+
 <a id="hardware"> <img  src="../../Images/blob/master/banners/hardware.png?raw=true" alt="Hardware"> </a>
 
 ### Skyminer
