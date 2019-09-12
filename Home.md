@@ -82,7 +82,7 @@ A Skyminer is the backbone of Skywire. Each Skyminer, consisting of at least one
 
 [To the Skyminer wiki ->](../../Skyminer/wiki)
 
-### HardwareWallet
+### Hardware Wallet
 
 > Text about Hardware Wallet and link to the wiki site
 
