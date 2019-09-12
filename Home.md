@@ -18,7 +18,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 
 <a id="Software"> <img  src="../../Images/blob/master/banners/software.png?raw=true" alt="Software"> </a>
 
-### CX & Libraries
+### CX
 
 <details>
 <summary>What is CX?</summary>
