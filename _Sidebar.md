@@ -5,8 +5,8 @@
 [**FAQ**](./FAQ)
 ***
 **Software**\
-[CX & Libraries](../../CX/wiki)\
-[Skycoin & CoinHours](../../Skycoin/wiki)\
+[CX](../../CX/wiki)\
+[Skycoin](../../Skycoin/wiki)\
 Fiber\
 [Skywire](../../Skywire/wiki)\
 [CXO](../../CXO/wiki)\
