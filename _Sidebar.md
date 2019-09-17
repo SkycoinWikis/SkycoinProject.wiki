@@ -14,8 +14,8 @@ Fiber\
 ***
 **Hardware**\
 [Skyminer](../../Skyminer/wiki)\
-[Wallet](../../HardwareWallet/wiki)\
-Wallet Dev Kit\
+[Skywallet](../../HardwareWallet/wiki)\
+Skywallet Dev Kit\
 [Antennas](../../Antennas/wiki)
 ***
 **Other Projects**\
