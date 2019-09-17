@@ -79,19 +79,32 @@ CXO incorporates and expands on the protocols utilized in other blockchain-based
 
 ### Skyminer
 
+<details>
+<summary>What is a Skyminer?</summary>
 A Skyminer is the backbone of Skywire. Each Skyminer, consisting of at least one node helps to develop and grow the meshnet. A Skyminer can be the official Skyminer from the [Store](https://store.skycoin.com/) or any other Desktop PC or Single Board Computer running the Skywire-Software.
+</details>
 
 [To the Skyminer wiki ->](../../Skyminer/wiki)
 
 ### Skywallet
 
+<details>
+<summary>What is the Skywallet?</summary>
+
 > Text about Hardware Wallet and link to the wiki site
+
+</details>
 
 [To the Skywallet wiki ->](../../Hardware-Wallet/wiki)
 
 ### Antennas
 
+<details>
+<summary>Details about the Antennas of Skycoin</summary>
+
 > Text about antennas and link to the wiki site
+
+</details>
 
 [To the Antennas wiki ->](../../Antennas/wiki)
 
