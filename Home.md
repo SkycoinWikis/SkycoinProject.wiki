@@ -81,6 +81,7 @@ CXO incorporates and expands on the protocols utilized in other blockchain-based
 
 <details>
 <summary>What is a Skyminer?</summary>
+<img src="https://zycrypto.com/wp-content/uploads/2018/02/Skyminer-Press-Release-1-1.png">
 A Skyminer is the backbone of Skywire. Each Skyminer, consisting of at least one node helps to develop and grow the meshnet. A Skyminer can be the official Skyminer from the <a href="https://store.skycoin.com/">Store</a> or any other Desktop PC or Single Board Computer running the Skywire-Software.
 </details>
 
