@@ -130,7 +130,9 @@ A Skyminer is the backbone of Skywire. Each Skyminer, consisting of at least one
 
 <a id="media"> <img  src="../../Images/blob/master/banners/media.png?raw=true" alt="Media"> </a>
 
-> don't know. maybe a feed / linklist to the latest Media things.
+> feed / linklist to the latest Media things.
+
+> rss feed?
 
 <a id="partnerships"> <img  src="../../Images/blob/master/banners/partnerships.png?raw=true" alt="Partnerships"> </a>
 
