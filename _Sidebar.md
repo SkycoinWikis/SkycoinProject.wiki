@@ -28,6 +28,6 @@ Skywallet Dev Kit\
 [**Social Networks**](./#social-networks)\
 [Telegram Groups](./Telegram)
 ***
-[**Store**](https://store.skycoin.com)
-[**Website**](https://skycoincom)
+[**Store**](https://store.skycoin.com)\
+[**Website**](https://skycoincom)\
 [**Organisation & Contact**](./#organisation-&-contact)
