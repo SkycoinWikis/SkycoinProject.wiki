@@ -27,6 +27,6 @@ Skywallet Dev Kit\
 [**Partnerships**](#partnerships)\
 [**Social Networks**](./#social-networks)
 ***
-[**Store**](https://store.skycoin.com/password)\
-[**Website**](https://skycoin.com)\
+<a href="https://store.skycoin.com" target="_blank">**Store**</a>\
+<a href="https://skycoin.com" target="_blank">**Website**</a>\
 [**Organisation & Contact**](./#organisation-&-contact)
