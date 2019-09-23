@@ -12,7 +12,7 @@ Fiber\
 [CXO](../../CXO/wiki)\
 [dmsg](../../dmsg/wiki)
 ***
-**Hardware**\
+[**Hardware**](./hardware)\
 [Skyminer](../../Skyminer/wiki)\
 [Skywallet](../../HardwareWallet/wiki)\
 Skywallet Dev Kit\
