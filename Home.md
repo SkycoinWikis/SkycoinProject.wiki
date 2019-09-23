@@ -115,6 +115,10 @@ A Skyminer is the backbone of Skywire. Each Skyminer, consisting of at least one
 
 > Text about workshops and link to the workshop site with the next dates.
 
+### Meetups
+
+* Thursday, Oct 17th 6-8pm at the New York City Blockchain Center
+
 <a id="skycoin-news"> <img  src="../../Images/blob/master/banners/skycoin-news.png?raw=true" alt="Skycoin News"> </a>
 
 [Youtube: Synth Talks - Skycoin Roadmap Part 1](https://youtu.be/nNq2iJj84QA)\
