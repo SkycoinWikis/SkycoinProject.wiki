@@ -25,7 +25,8 @@ Skywallet Dev Kit\
 ***
 [**Media**](#media)\
 [**Partnerships**](#partnerships)\
-[**Social Networks**](./#social-networks)
+[**Social Networks**](./#social-networks)\
+[Telegram Groups](./Telegram)
 ***
 [**Store**](https://store.skycoin.com)
 [**Website**](https://skycoincom)
