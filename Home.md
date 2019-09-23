@@ -117,6 +117,11 @@ A Skyminer is the backbone of Skywire. Each Skyminer, consisting of at least one
 
 <a id="skycoin-news"> <img  src="../../Images/blob/master/banners/skycoin-news.png?raw=true" alt="Skycoin News"> </a>
 
+[Youtube: Synth Talks - Skycoin Roadmap Part 1](https://youtu.be/nNq2iJj84QA)\
+[Youtube: Synth Talks - Skycoin Roadmap Part 2](https://youtu.be/BQggxK8VsRs)\
+[Youtube: Synth Talks - Skycoin Roadmap Part 3](https://youtu.be/RlJFJHqcKjU)\
+[Youtube: Synth Talks - Skycoin Roadmap Part 4](https://youtu.be/QmRV3edG1cE)
+
 [To the Skycoin Blog ->](https://www.skycoin.net/blog/)
 
 <a id="media"> <img  src="../../Images/blob/master/banners/media.png?raw=true" alt="Media"> </a>
@@ -126,6 +131,7 @@ A Skyminer is the backbone of Skywire. Each Skyminer, consisting of at least one
 <a id="partnerships"> <img  src="../../Images/blob/master/banners/partnerships.png?raw=true" alt="Partnerships"> </a>
 
 <a href="https://twitter.com/LBank_Exchange/status/1161952890262413312"> <img src="https://pbs.twimg.com/media/ECAK6EsU8AELlA8.jpg" width="120"></a>
+<a href="https://twitter.com/blockchain_nyc/status/1175770772951973888"> <img src="https://pbs.twimg.com/media/EFEB4XlWsAAfEcv.jpg" width="425"></a>
 
 <a id="social-networks"> <img  src="../../Images/blob/master/banners/social-networks.png?raw=true" alt="Social Networks"> </a>
 
