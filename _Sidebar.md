@@ -4,7 +4,7 @@
 [**Roadmap**](./Roadmap)\
 [**FAQ**](./FAQ)
 ***
-**Software**\
+[**Software**](./software)\
 [CX](../../CX/wiki)\
 [Skycoin](../../Skycoin/wiki)\
 Fiber\
