@@ -20,8 +20,8 @@ Skywallet Dev Kit\
 ***
 **Other Projects**\
 [Captain SKY - Comics](./captain-sky)
-***
-**Workshops**
+[Workshops](#workshops)
+[Meetups](#meetups)
 ***
 [**Media**](#media)\
 [**Partnerships**](#partnerships)\
