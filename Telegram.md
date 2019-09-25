@@ -70,6 +70,29 @@ For activity statistics on Skycoin’s main room in Telegram, such data is avail
 ***
 </details>
 <details>
+<summary>Skycoin Support</summary>
+
+[t.me/SkycoinTechSupport](https://t.me/SkycoinTechSupport)\
+Founded: `02.11.2017`\
+Admin: [Synth](https://t.me/haltingstate)\
+Mods: [Lawful](https://t.me/Legitimvs) / [K.](https://t.me/Paperstream) / [Drew MacSkyver](https://t.me/MacSkyver) / [Moojie](https://t.me/Moojie) / [Professor Kubyashi](https://t.me/ProfessorKubyashi) / [asxtree](https://t.me/asxtree)
+
+Experiencing issues with a Skycoin wallet? Don’t worry, simply say hello and state your problem. One of the many admins, developers, or community members will be by to help you through. Your situation may be frustrating, but remember to stay calm and friendly as this is a free service being provided and these are other people on the line. When you’re fixed up and ready to go, maybe shoot them some Skycoin as thanks for the effort.
+***
+</details>
+<details>
+<summary>Skycoin FAQ</summary>
+
+[t.me/SkyFAQ](https://t.me/SkyFAQ)\
+Founded: `02.09.2019`\
+Creator: [Lawful](https://t.me/Legitimvs)\
+Admin: [Synth](https://t.me/haltingstate)\
+Mods: [Amaury Hernandez](https://t.me/amherag) / [K.](https://t.me/Paperstream) / [Drew MacSkyver](https://t.me/MacSkyver) / [Moojie](https://t.me/Moojie) / [Professor Kubyashi](https://t.me/ProfessorKubyashi)
+
+Frequently asked questions about all technologies created by the Skycoin Project are answered here. Simply type your query and our bots will identify keywords in your question then respond with a brief informative answer as to what that technology is and does as well as resources for where you can learn more about it. The bots’ responses also contain relevant Telegram rooms for you to join and automatically pings developers and other team members who have worked on or are educated in the relevant tech so they can assist you further in learning how everything here comes together to form a cohesive vision in bringing secure and uncensored internet to the masses and more.
+***
+</details>
+<details>
 <summary>Skycoin News</summary>
 
 [t.me/SkycoinNews](https://t.me/SkycoinNews)\
@@ -173,3 +196,57 @@ Founded: `24.08.2017`
 </details>
 
 ## Skywire
+<details>
+<summary>Skywire</summary>
+
+[t.me/Skywire](https://t.me/Skywire)\
+Founded: `16.12.2017`\
+Admin: [Synth](https://t.me/haltingstate)\
+Mods: [Lawful](https://t.me/Legitimvs) / [K.](https://t.me/Paperstream) / [asxtree](https://t.me/asxtree)
+
+Some of the true heroes in the Skycoin community are the tireless leaders and meshnet enthusiasts found inside the Skywire room. They constantly assist newcomers of every skill level through the process of assembling and configuring their official and DIY Skyminers. Skywire is the largest project currently being spearheaded by the Skycoin team. By building meshnet architecture and custom hardware to replace the current internet, we see how privacy, security, and control are given back to the users who can also receive payments for forwarding each other’s encrypted data packets. Broad in scope and high in aim, Skywire is being realized by many thousands of people around the globe. Once you’ve been helped to get your nodes earning Skycoin and Coin Hours over Skywire, don’t forget to thank or even tip your tech support. This is a labor of love. Another great way to get involved with Skywire is via the [Skycoin Wireless User’s Group](https://skywug.net/).
+To order an official Skyminer please visit the [Skycoin Hardware Store](https://store.skycoin.com/).
+***
+</details>
+<details>
+<summary>Skywire Meta</summary>
+
+[t.me/SkywireMeta](https://t.me/SkywireMeta)\
+Founded: `15.08.2018`\
+Creator: [icocountdown](https://t.me/AlexanderICO)\
+Admins: [K.](https://t.me/Paperstream) / [Zanshi](https://t.me/SkycoinZanshi)
+
+This is a space where wider discussions of Skywire’s technical and general workings can take place between newcomers, developers, and collaborators whereas the traditional Skywire room is dedicated to the actual setup of Skywire software systems and Skyminers. Whether it relates to the code, hardware, local legislation, global trends, or new opportunities, this is where the general meshnet conversation happens.
+***
+</details>
+<details>
+<summary>Skywire PSA</summary>
+
+[t.me/SkywirePSA](https://t.me/SkywirePSA)\
+Founded: `18.06.2018`\
+
+*Announcement channel*. Broadcasting public service announcements for those involved in the Skywire meshnet project. A necessity for anyone partaking in the network’s current testnet phase.
+***
+</details>
+<details>
+<summary>Skywire Antenna Group</summary>
+
+[t.me/Skycoin](https://t.me/Skycoin)\
+Founded: `14.02.2019`\
+Creator: [Synth](https://t.me/haltingstate)\
+Admins: [K.](https://t.me/Paperstream) / [Moojie](https://t.me/Moojie) / [Professor Kubyashi](https://t.me/ProfessorKubyashi) / [Lawful](https://t.me/Legitimvs) / [R[KittyCash]](https://t.me/erichkaestner)
+
+Here we focus upon the development setup for Skywire’s mainnet soft launch and antenna testing. Those with network skills are encouraged to join.
+***
+</details>
+<details>
+<summary>Skywire Mainnet</summary>
+
+[t.me/SkywireMainnet](https://t.me/SkywireMainnet)\
+Founded: `05.03.2019`\
+Creator: [R[KittyCash]](https://t.me/erichkaestner)\
+Admin: [Lawful](https://t.me/Legitimvs)
+
+Skywire is in a public developer’s mainnet already, but the full public mainnet for the rest of the world is fast approaching. Users here speak of and organize the roll-out of Skywire in their areas, learn from other users, and coordinate with the developers.
+***
+</details>
