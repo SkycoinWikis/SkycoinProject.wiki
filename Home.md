@@ -6,16 +6,6 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 
 [Roadmap of the SkycoinProject](./Roadmap)
 
-## Table of Contents
-* [Software](#software)
-* [Hardware](#hardware)
-* [Other Projects](#other-projects)
-* [Skycoin News](#skycoin-news)
-* [Media](#media)
-* [Partnerships](#partnerships)
-* [Social Networks](#social-networks)
-* [Organisation & Contact](#organisation-&-contact)
-
 <a id="Software"> <img  src="../../Images/blob/master/banners/software.png?raw=true" alt="Software"> </a>
 
 [Discover our Software ->](./software)
