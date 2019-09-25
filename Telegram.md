@@ -522,3 +522,160 @@ Creator: [Solar Bankers](https://t.me/SolarBankersTelegram)\
 The Solar Bankers price speculation channel and trading room for arranging peer-to-peer deals with SLB. You are advised to ask for escrow services. Any direct deals are done entirely at your own risk. For top security in your trades, use the exchanges.
 ***
 </details>
+
+# Offshoot Communities & Side Projects
+## Tools
+<details>
+<summary>Wing Commander [Dev & Support]</summary>
+
+[t.me/WingCommander_DevSupport](https://t.me/WingCommander_DevSupport)\
+Founded: `08.08.2018`\
+Creator: [BigOokie](https://t.me/BigOokie)\
+Admin: [Moojie](https://t.me/Moojie)
+
+Once again, BigOokie has taken it upon himself to do a great service to the greater Skycoin and Skywire community. Wing Commander is an open source Telegram bot written in GO, the language upon which Skycoin’s very own CX language was modeled. Here our users and developers focus upon the development, features, and testing of the Wing Commander bot. Its purpose is to help Skywire service providers manage their Skyminers and immediately know of any service interruptions, whether they are possess official units or any of the incredibly varied DIY builds. Visit the [code repo](https://github.com/BigOokie/skywire-wing-commander) and read the [documentation](https://github.com/BigOokie/skywire-wing-commander/blob/master/README.md) to learn more and help design this wonderful tool.
+***
+</details>
+<details>
+<summary>Skyfleet News</summary>
+
+[t.me/SkyfleetNews](https://t.me/SkyfleetNews)\
+Founded: `09.01.2019`\
+Creator: [Drew MacSkyver](https://t.me/MacSkyver) / 
+
+*Announcement channel*. Follow news, major and minor, relating to all facets of Skycoin, Skywire, CX, other SkySuite technologies, proprietary hardware releases, community engagement programs, development updates, interviews with team members, local meet-ups around the globe, and anything else you could want to know.
+***
+</details>
+<details>
+<summary>Skyfleet Network</summary>
+
+[t.me/SkyfleetNetwork](https://t.me/SkyfleetNetwork)\
+Founded: `16.06.2019`\
+Creator: [Lawful](https://t.me/Legitimvs)\
+Admin: [Professor Kubyashi](https://t.me/ProfessorKubyashi)
+
+Movers, shakers, technicians, experts, and more of Skyfleet from across the globe coordinate here for the betterment of Skycoin, Skywire, CX, and each other. Share your area of expertise and orchestrate with other motivated individuals, expanding your own Web-of-Trust.
+***
+</details>
+<details>
+<summary>Skyfleet Academy</summary>
+
+[t.me/SkyfleetAcademy](https://t.me/SkyfleetAcademy)\
+Founded: `15.11.2018`\
+Creator: [BigOokie](https://t.me/BigOokie)\
+Admin: [Moojie](https://t.me/Moojie)
+
+Skyfleet is made of men and women of action. People who are willing to go out and do things rather than talking and hoping. Skycoin, Skywire, and CX are always in need of more developers and that’s why the new Academy was formed. Members gather here to gather and share resources and tips along their journeys of self education to become developers themselves in service of the project. Self betterment is important but so is bettering the world around you. Contribute to the creation of the first truly free internet today by joining up and learning new skills in CX, Go, Python, Bash, Angular 2, and React.js. If you’re already skilled in Go then come grab a free copy of [Skycoin’s CX language textbook](http://www.github.com/skycoin/cx/releases) and get right to it!
+***
+</details>
+<details>
+<summary>Skycoin Social Media</summary>
+
+[t.me/SkycoinSocial](https://t.me/SkycoinSocial)\
+Founded: `22.06.2019`\
+
+*Announcement channel*. Reddit, Twitter, and Facebook posts from the official Skycoin channels are automatically amalgamated here by Skybots.
+***
+</details>
+<details>
+<summary>Sticker BLAST!</summary>
+
+[t.me/SkycoinStickerBLAST](https://t.me/SkycoinStickerBLAST)\
+Founded: `08.01.2019`\
+Creator: [Daken Freeborn](https://t.me/SkyEvent)\
+Admin: [Lawful](https://t.me/Legitimvs) / [Drew MacSkyver](https://t.me/MacSkyver) / [Moojie](https://t.me/Moojie) / [Professor Kubyashi](https://t.me/ProfessorKubyashi)\
+Mods: [Sofria W](https://t.me/SofriaW) / [Julian of Sky Born](https://t.me/juliansky2012) / [Philippe](https://t.me/Cryptoble)
+
+Skycoin takes to the streets with guerrilla marketing! Skyfleet gathers here to order a variety of stickers, share graphics and templates for printing off their own batches, and share where they’ve slapped their little ads along their travels. Users are also bound to post photos of where they’ve found other people’s Skycoin, Skywire, or KittyCash stickers in the wild. Come get some stickers then make sure to share them with your friends, family, strangers, and city!
+***
+</details>
+<details>
+<summary>Skywire DIY</summary>
+
+[t.me/SkywireDIY](https://t.me/SkywireDIY)\
+Founded: `05.09.2018`\
+Admins: [axstree](https://t.me/axstree) / [Lawful](https://t.me/Legitimvs) / [Drew MacSkyver](https://t.me/MacSkyver) / [Moojie](https://t.me/Moojie) / [Professor Kubyashi](https://t.me/ProfessorKubyashi)
+
+How do you turn trash to gold? Teach the world how to use what’s around them to build a meshnet from scraps. Do you have hardware or software skills? Do you want to help design or organize Skywire setups across the poorest regions of the Earth? The Skywire DIY group aims to create disseminate guides on how people anywhere can use the garbage and scraps around them to assemble antennas and receivers in true DIY fashion. While initially focusing on the Skycoin Africa group, this is a global project. Wokfi, cantennae, Yagi-Uda, and any other telecom infrastructure which you can build from scrap belongs here.
+***
+</details>
+<details>
+<summary>Sky Makers</summary>
+
+[t.me/SkyMakers](https://t.me/SkyMakers)\
+Founded: `31.03.2018`\
+Creator: [Jialee](https://t.me/Gumler)
+Admins: [Lawful](https://t.me/Legitimvs) / [K.](https://t.me/Paperstream) / [Moojie](https://t.me/Moojie) / [Professor Kubyashi](https://t.me/ProfessorKubyashi)
+
+Skyfleet wants Skywire, Skycoin, CX, and its other technologies to spread far and wide. Our people and our project are extremely interested in making a variety of real world hardware products with hard applications. For that reason, Sky Makers was born. Branching out into potential uses such as VANETs, ATMs, phones, gaming systems and media centers, public phones, and more, Sky Makers aims to implement and integrate Skycoin, Skywire, CX, and other technologies wherever able.
+***
+</details>
+<details>
+<summary>Skystation</summary>
+
+[t.me/Skystation](https://t.me/Skystation)\
+Founded: `31.03.2018`\
+Creator: [Jialee](https://t.me/Gumler)\
+Admins: [axstree](https://t.me/axstree) / [Moojie](https://t.me/Moojie) / [Lawful](https://t.me/Legitimvs)\
+Mods:  [BigOokie](https://t.me/BigOokie) / [Fizzle](https://t.me/scafold)
+
+The Skystation is a community passion project envisioned as a media platform. Streaming music, movies, TV shows, and playing video games via emulators are the goals of the community. Eventually the goal is to host a Skycoin version of YouTube made in [CX Labs](https://t.me/CXLabs), run games like [KittyCash](https://kittycash.io), and utilize the [CXO](https://t.me/SkycoinCXO) protocol for content distribution.
+*** 
+</details>
+
+## Media
+<details>
+<summary>Skybrary Reading Room</summary>
+
+[t.me/Skybrary](https://t.me/Skybrary)\
+Founded: `17.06.2018`\
+Creator: [Lawful](https://t.me/Legitimvs)\
+Admin: [Synth](https://t.me/haltingstate)\
+Mods: [Professor Kubyashi](https://t.me/ProfessorKubyashi)
+
+The Skycoin book club. Our community and developers read lots of interesting materials. The Skybrary is where you can easily find the many quality books mentioned in any Skycoin chatroom all gathered into one place along with ones listed only here. Share your favorite classic, a hidden gem, or even an interesting scientific paper. The vast majority of books referenced are accompanied by links to online archives where you can legally download them for free in a variety of formats. Find new favorite books on history, medicine, science fiction, technical guides, political biographies, spy thrillers, and more from the shelves of the lead Skycoin developers and active community members. Join the reading society.
+***
+</details>
+<details>
+<summary>Skybrary Archive</summary>
+
+[t.me/SkybraryArchive](https://t.me/SkybraryArchive)\
+Founded: `17.06.2018`
+
+*Announcement channel*. The Skybrary Reading Room’s book depo. All of the books, links, scientific literature, and reference materials — none of the chat.
+***
+</details>
+<details>
+<summary>CineSKY</summary>
+
+[t.me/CineSKY](https://t.me/CineSKY)\
+Founded: `30.08.2018`\
+Creator: [Lawful](https://t.me/Legitimvs)\
+Admin: [Professor Kubyashi](https://t.me/ProfessorKubyashi)
+
+Where Skyfleet comes together to share upcoming movies and shows they’re interested in. Discuss old favorites and discover new ones. Post trailers for something which intrigues you. Whatever your country is making or has made, share the classics with film buffs and cinephiles in Skyfleet.
+***
+</details>
+<details>
+<summary>SkyTV</summary>
+
+[t.me/skycoinTVjunkies](https://t.me/skycoinTVjunkies)\
+Founded: `21.06.2019`\
+Creator: \
+Admin: [Lawful](https://t.me/Legitimvs)\
+Mods: [Moses Narrow](https://t.me/moe_narrow)
+
+Skyfleet shares and chats about their favorite TV shows and miniseries from around the world. Post your own country’s best productions, recommend a classic, or find something new. Your ability to Skyflix and chill over Skywire will be here soon enough.
+***
+</details>
+<details>
+<summary>SkyTunes</summary>
+
+[t.me/Sky_Tunes](https://t.me/Sky_Tunes)\
+Founded: `30.08.2018`\
+Creator: [Lawful](https://t.me/Legitimvs)\
+Admins: [Moojie](https://t.me/Moojie) / [Professor Kubyashi](https://t.me/ProfessorKubyashi)\
+
+Skyfleet members are sharing their favorite music of any genre from across the globe and all of history. Stop on by, share a tune, and discover something new. Have you written a song for Skycoin? You’re not alone there! Share your work with Skyfleet.
+***
+</details>
