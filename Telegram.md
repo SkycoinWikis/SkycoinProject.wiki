@@ -679,3 +679,27 @@ Admins: [Moojie](https://t.me/Moojie) / [Professor Kubyashi](https://t.me/Profes
 Skyfleet members are sharing their favorite music of any genre from across the globe and all of history. Stop on by, share a tune, and discover something new. Have you written a song for Skycoin? You’re not alone there! Share your work with Skyfleet.
 ***
 </details>
+
+## Games
+<details>
+<summary>Friendly Platypus Coin Hour Games</summary>
+
+[t.me/GoldenCoinhourShower](https://t.me/GoldenCoinhourShower)\
+Founded: `28.11.2018`\
+Creator: [Professor Kubyashi](https://t.me/ProfessorKubyashi)\
+Admin: [GoldSCH](https://t.me/GoldXT)\
+Mods: [Daniel White](https://t.me/benji241)
+
+Welcome to the Skycoin and Coin Hour giveaway game channel run by GoldXT! Our favorite friendly platypus has “too many” Coin Hours and is always holding some sort of contest to get rid of them. Feel free to come hold your own SKY and SCH related giveaways here too!
+***
+</details>
+<details>
+<summary>Skycoin Poker (Unofficial)</summary>
+
+[t.me/SkycoinNLHPoker](https://t.me/SkycoinNLHPoker)\
+Founded: `23.07.2018`\
+Creator: [Eghan](https://t.me/futurezgambler)\
+
+No limit Texas Hold’em poker with Omaha as an option and a buy-in and pot where only Skycoin is used. Winner takes all. Buy-backs are enabled only if there are twelve players or more. Tournament structuring supersedes winner takes all when there are enough players for various games or if the buy-in is higher than normal. Games are organized only on group accepted free-to-play platforms.
+***
+</details>
