@@ -703,3 +703,63 @@ Creator: [Eghan](https://t.me/futurezgambler)\
 No limit Texas Hold’em poker with Omaha as an option and a buy-in and pot where only Skycoin is used. Winner takes all. Buy-backs are enabled only if there are twelve players or more. Tournament structuring supersedes winner takes all when there are enough players for various games or if the buy-in is higher than normal. Games are organized only on group accepted free-to-play platforms.
 ***
 </details>
+
+## Culinary
+<details>
+<summary>Skycoin Recipes</summary>
+
+[t.me/SkyFiberRecipes](https://t.me/SkyFiberRecipes)\
+Founded: `12.10.2018`\
+Creator: [K.](https://t.me/Paperstream)\
+Mods: [Lawful](https://t.me/Legitimvs) / [Moojie](https://t.me/Moojie) / [Professor Kubyashi](https://t.me/ProfessorKubyashi) / [axstree](https://t.me/asxtree)
+
+The proverbial kitchen where Skyfleet recharges with good home cooking. A long day of cryptocurrency research, trading, teaching, building nodes, and programming requires a solid meal. With users from around the world, there are bound to be recipes which you’ve never seen before and will want to try out. Make sure there’s enough (Skycoin) Fiber in your diet!
+***
+</details>
+<details>
+<summary>Skyfleet’s Meats</summary>
+
+[t.me/ProofOfSteaks](https://t.me/ProofOfSteaks)\
+Founded: `30.03.2019`\
+Creator: [Lawful](https://t.me/Legitimvs)\
+Admins: [Moojie](https://t.me/Moojie) / [Professor Kubyashi](https://t.me/ProfessorKubyashi)
+
+Skyfleet loves meat but we know that not everyone feels the same way. For this reason we’ve quarantined the products of our BBQ, roast, sous-vide, pan searing, and other cook-off adventures so that those who are interested in meats, cuts, and preparation techniques can still enjoy themselves as much as ever. Stop on by Skyfleet’s Meats and post your own Proof of Steak!
+***
+</details>
+<details>
+<summary>SKY Brewers</summary>
+
+[t.me/SkyBrewers](https://t.me/SkyBrewers)\
+Founded: `28.08.2018`\
+Creator: [Lawful](https://t.me/Legitimvs)\
+Admin: [Professor Kubyashi](https://t.me/ProfessorKubyashi)
+
+Brewers, distillers, and drinkers of discerned tastes welcome. A brewhouse and barroom. Share your recipes, equipment, books, brewing photos, and final products with Skyfleet. Give advice to fledgling brewers or learn a few new tricks for your own benefit. Cheers!
+***
+</details>
+<details>
+<summary>SKY FIT</summary>
+
+[t.me/SkycoinFit](https://t.me/SkycoinFit)\
+Founded: `18.06.2018`\
+Creator: [Lawful](https://t.me/Legitimvs)\
+Admins: [Professor Kubyashi](https://t.me/ProfessorKubyashi) / [crispy](https://t.me/tendies)
+
+Skyfleet wants to stay fit. So should you. Enlist with the SKY FIT crew to become the best you possible. Just as you deserve the best crypto in the world, you and Skycoin both deserve the best you in the world. Strengthen that grip and hold on to your bags for as long as you can. Benching Skyminers is just the beginning. Make us proud. Discover and share workout regimens, dietary plans, and supplements with others.
+***
+</details>
+<details>
+<summary>Apocalypse Almost</summary>
+
+[t.me/SkyPreppers](https://t.me/SkyPreppers)\
+Founded: `24.03.2019`\
+Creator: [Professor Kubyashi](https://t.me/ProfessorKubyashi)\
+Admin: [Lawful](https://t.me/Legitimvs)
+
+Skyfleet loves security. That said, this fascination doesn’t relegate itself to only hardware and software security, its extends itself to all sorts of other skills and practices. Survivalism, self-sufficiency, and security are paramount to a safe life. Learn what it takes to live comfortably and prepare yourself against all threats.
+***
+</details>
+
+# Regional & Non-English Language Groups
+## Africa
