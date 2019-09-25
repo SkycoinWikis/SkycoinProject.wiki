@@ -28,7 +28,7 @@ A Skyminer is the backbone of Skywire. Each Skyminer, consisting of at least one
 
 </details>
 
-[To the Skywallet wiki ->](../../Hardware-Wallet/wiki)
+[To the Skywallet wiki ->](../../HardwareWallet/wiki)
 
 ## Antennas
 
