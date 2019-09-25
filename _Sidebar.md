@@ -19,8 +19,8 @@ Skywallet Dev Kit\
 [Antennas](../../Antennas/wiki)
 ***
 **Other Projects**\
-[Captain SKY - Comics](./captain-sky)
-[Workshops](#workshops)
+[Captain SKY - Comics](./captain-sky)\
+[Workshops](#workshops)\
 [Meetups](#meetups)
 ***
 [**Media**](#media)\
