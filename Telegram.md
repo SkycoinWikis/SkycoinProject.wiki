@@ -97,7 +97,7 @@ An area reserved for price talk, trade discussions, and technical analysis. When
 [t.me/SkycoinMeetups](https://t.me/SkycoinMeetups)\
 Founded: `27.09.2018`\
 Creator: [Daken Freeborn](https://t.me/SkyEvent)\
-Admins: [Drew MacSkyver](https://t.me/MacSkyver) / [Moojie](https://t.me/Moojie)\
+Admins: [Drew MacSkyver](https://t.me/MacSkyver) / [Moojie](https://t.me/Moojie)
 
 Welcome to Skycoin Meetups!\
 This room is for brainstorming ideas and constructive thinking about how to host meetups. If you are interested in hosting, you can either organize your own Skycoin meetup or get involved in a local blockchain/crypto meetup and present Skycoin there. We have [a great presentation and several other infographics](https://drive.google.com/drive/folders/17q6lhWDIL4MRT18A1fDqNWISwoDCfPOy) for you . To get started, review the meetup documents and plan your meetup outline. We have Chinese, Japanese, Korean, Russian, German, Spanish, French, Italian and Romanian translations available with Portuguese and more incoming. There are also community-made presentations specifically for [CX](https://www.docdroid.net/GMRn9cI/cx-presentation.pdf) and [Skywire](https://pdfhost.io/v/qYAWF6g4a_SkywirePresentationpdf.pdf). Investigate [meetup.com](https://meetup.com/) for local crypto & blockchain groups in your area. These are a great way to meet like-minded people and get involved. Also, if you are thinking about hosting a meetup, presenting at one that is already organized is another way to get started! Let us know if you have any questions.
@@ -110,7 +110,7 @@ Thank you for hosting and becoming a [Skycoin Ambassador](https://t.me/SkycoinAm
 [t.me/SkycoinDevelopers](https://t.me/SkycoinDevelopers)\
 Founded: `04.03.2018`\
 Creator: [Lawful](https://t.me/Legitimvs)\
-Admins: [Drew MacSkyver](https://t.me/MacSkyver) [K.](https://t.me/Paperstream)
+Admins: [Drew MacSkyver](https://t.me/MacSkyver) / [K.](https://t.me/Paperstream)
 
 Are you a developer? Are you interested in the development of Skycoin, Skywire, Skycoin Fiber, CX, CXO or other powerful libraries, Obelisk, SKY BBS, the SKY DEX, the numerous new hardware products, and more? Here’s where you belong. Read up and ask your questions to figure out how things work and how you can help. Follow the inner workings of Skycoin’s most crucial elements as they evolve. The R&D is strong with SkySuite.
 ***
