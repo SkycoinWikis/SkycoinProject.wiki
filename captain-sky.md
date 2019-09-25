@@ -25,4 +25,4 @@ Check out his [Twitter](https://twitter.com/isidore_mbuma)
 
 ## #5 Coin Hours
 
-[![Comic #5](https://pbs.twimg.com/media/EFTE_kIXsAAmT9X.jpg:large)](https://pbs.twimg.com/media/EFTE_kIXsAAmT9X.jpg:large)
+[![Comic #5](https://pbs.twimg.com/media/EFTKcUXXYAERX3m.jpg:large)](https://pbs.twimg.com/media/EFTKcUXXYAERX3m.jpg:large)
