@@ -1,11 +1,9 @@
 ![Telegram](../../Images/blob/master/headers/telegram.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » **SOCIAL NETWORKS** » **TELEGRAM**
 
-# Telegram Groups
-
 > TODO Copy all from https://medium.com/skyfleet-captains-log/skycoin-community-maps-telegram-dd4500072771
 
-#### Table of Contents
+### Table of Contents
 
 <details>
 <summary>Official</summary>
@@ -56,8 +54,8 @@
 
 </details>
 
-## Official
-### Skycoin
+# Official
+## Skycoin
 <details>
 <summary>Skycoin — Building the New Internet</summary>
 
@@ -174,4 +172,4 @@ Founded: `24.08.2017`
 ***
 </details>
 
-### Skywire
+## Skywire
