@@ -17,4 +17,12 @@ Check out his [Twitter](https://twitter.com/isidore_mbuma)
 
 ## #3 Captain SKY vs. Captain BIT
 
-![Comic #2](https://pbs.twimg.com/media/EC_3hBCXYAAZ2BI.jpg:large)
+![Comic #3](https://pbs.twimg.com/media/EC_3hBCXYAAZ2BI.jpg:large)
+
+## #4 The Skywire Network
+
+![Comic #4](https://pbs.twimg.com/media/EFTEddzWsAAM_Ks.jpg:large)
+
+## #5 Coin Hours
+
+![Comic #5](https://pbs.twimg.com/media/EFTE_kIXsAAmT9X.jpg:large)
