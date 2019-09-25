@@ -36,6 +36,8 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 
 ### Meetups
 
+Join the [Skycoin Meetups Telegram Group](https://t.me/SkycoinMeetups) for more information.
+
 * Thursday, Oct 17th 6-8pm at the New York City Blockchain Center
 
 <a id="skycoin-news"> <img  src="../../Images/blob/master/banners/skycoin-news.png?raw=true" alt="Skycoin News"> </a>
