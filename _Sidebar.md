@@ -23,8 +23,8 @@ Skywallet Dev Kit\
 [Workshops](#workshops)\
 [Meetups](#meetups)
 ***
-[**Media**](#media)\
-[**Partnerships**](#partnerships)\
+[**Media**](./#media)\
+[**Partnerships**](./#partnerships)\
 [**Social Networks**](./#social-networks)\
 [Telegram Groups](./Telegram)
 ***
