@@ -32,7 +32,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 
 ### Workshops
 
-> Text about workshops and link to the workshop site with the next dates.
+> Here we will list and or link all upcoming workshops regarding Skycoin's projects.
 
 ### Meetups
 
@@ -51,9 +51,7 @@ Join the [Skycoin Meetups Telegram Group](https://t.me/SkycoinMeetups) for more 
 
 <a id="media"> <img  src="../../Images/blob/master/banners/media.png?raw=true" alt="Media"> </a>
 
-> feed / linklist to the latest Media things.
-
-> rss feed?
+> Here we will list all relevant media mentionings.
 
 <a id="partnerships"> <img  src="../../Images/blob/master/banners/partnerships.png?raw=true" alt="Partnerships"> </a>
 
