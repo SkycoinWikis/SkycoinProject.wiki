@@ -26,6 +26,10 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 
 <a id="other-projects"> <img  src="../../Images/blob/master/banners/other-projects.png?raw=true" alt="Other Projects"> </a>
 
+### Captain SKY - Comics
+
+[Read the comics of Captain SKY](./captain-sky)
+
 ### Workshops
 
 > Text about workshops and link to the workshop site with the next dates.
