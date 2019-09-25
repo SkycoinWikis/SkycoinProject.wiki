@@ -69,7 +69,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 
 <div align="center">
 <b>
-<a href="contact@skycoin.com">contact@skycoin.com</a>
+<a href="mailto:contact@skycoin.com">contact@skycoin.com</a>
 </b>
 </div>
 
