@@ -32,6 +32,7 @@ Join the [Skycoin Meetups Telegram Group](https://t.me/SkycoinMeetups) for more 
 
 <a id="skycoin-news"> <img  src="../../Images/blob/master/banners/skycoin-news.png?raw=true" alt="Skycoin News"> </a>
 
+**Roadmap Talks**\
 [Youtube: Synth Talks - Skycoin Roadmap Part 1](https://youtu.be/nNq2iJj84QA)\
 [Youtube: Synth Talks - Skycoin Roadmap Part 2](https://youtu.be/BQggxK8VsRs)\
 [Youtube: Synth Talks - Skycoin Roadmap Part 3](https://youtu.be/RlJFJHqcKjU)\
