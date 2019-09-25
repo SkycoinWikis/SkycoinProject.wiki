@@ -297,3 +297,228 @@ A technical work space for implementing new and classic games in Skycoin’s CX 
 </details>
 
 ### Libraries
+<details>
+<summary>Skycoin CXO</summary>
+
+[t.me/SkycoinCXO](https://t.me/SkycoinCXO)\
+Founded: `01.09.2018`\
+Creator: [Evan Lin](https://t.me/evanlinjin)\
+Admin: [Synth](https://t.me/haltingstate)\
+Mods: [Lawful](https://t.me/Legitimvs) / [Moojie](https://t.me/Moojie) / [Kostyarin](https://t.me/kostyarin_cxo)
+
+CXO is a new immutable object system developed for use over Skywire which uses Content Addressable Storage aimed is at Content Delivery Networks. Here you’ll find a technical chatroom for furthering development and understanding of this next generation file sharing protocol. While it doesn’t require CX to be used, it will eventually be wrapped in for even greater power. CXO is ready for you to build new tech with today.
+***
+</details>
+<details>
+<summary>CXFX</summary>
+
+[t.me/CXFX](https://t.me/CXFX)\
+Founded: `18.03.2017`\
+Creator: [2dbug](https://t.me/rd2dbug)\
+Admin: [Amaury Hernandez](https://t.me/amherag)\
+Mods: [Lawful](https://t.me/Legitimvs) / [Drew MacSkyver](https://t.me/MacSkyver) / [Moojie](https://t.me/Moojie) / [Professor Kubyashi](https://t.me/ProfessorKubyashi)
+
+CXFX is the graphics and sound library for our CX programming language. Capable of beautifully rendered objects and environments, projectiles, and more. Use the CXFX engine to build immutable games in 3D! Show Skyfleet and the rest of the cryptosphere what you can create with this new library.
+***
+</details>
+<details>
+<summary>CXSL + SkyML</summary>
+
+[t.me/CXLibraries](https://t.me/CXLibraries)\
+Founded: `10.05.2019`\
+Creator: [Lawful](https://t.me/Legitimvs)\
+Admin: [Synth](https://t.me/haltingstate)\
+Mods: [K.](https://t.me/Paperstream) / [Moojie](https://t.me/Moojie) / [Professor Kubyashi](https://t.me/ProfessorKubyashi)
+
+The CX Mathematics & the CX Standard Library are new personal passion projects of Koerner’s. CXM aims to provide tools and functionality for the computation and visualization of complex multi-physics simulation, bringing additional value to CXFX’s graphics engine for games, scientific research applications, and more. Read his article on CXM for more information straight from the source. CXSL seeks to create a greater trove of resources for developers to assist in standardizing and accelerating their development of CX dapps. It will provide general purpose algorithms, data structures, and other tools for manipulation as well as general development. CXM is being wrapped into SkyML, our community-made machine learning technology which is being forged for fun and for science.
+***
+</details>
+
+## Bounty Programs
+<details>
+<summary>Skycoin Rewards</summary>
+
+[t.me/SkycoinRewards](https://t.me/SkycoinRewards)\
+Founded: `04.03.2018`\
+Creator: [Drew MacSkyver](https://t.me/MacSkyver)\
+Admins: [Lawful](https://t.me/Legitimvs) / [Moojie](https://t.me/Moojie) / [Professor Kubyashi](https://t.me/ProfessorKubyashi)\
+Mod: [Joel Cuthriell](https://t.me/joelculthriell)
+
+Are you trying to earn some Skycoin? Do you want to contribute to the community? [Skycoin Rewards](https://medium.com/skyfleet-captains-log/skycoin-rewards-program-is-live-c5b54fe44dea) is the program for you! Write an article, make an infographic, put together a video, record a song, help advertise SkySuite’s technologies, host a meet-up, create some artwork or memes, or do whatever you want, but make sure to submit your efforts for judgement by the panel in exchange for SkyCred! SkyCred works as tickets in a monthly raffle for portions of a pot of $3,000 USD of Skycoin plus a jackpot and other rewards.
+If you have any questions then please forward them to the SRP Manager, [Professor Kubyashi](https://t.me/ProfessorKubyashi).
+Put forth your best efforts and enter the [Skycoin Rewards contest](https://medium.com/skyfleet-captains-log/win-monthly-skycoin-rewards-program-srp-74a3c8ea0d5) today!
+***
+</details>
+<details>
+<summary>Skycoin Bounty Program</summary>
+
+[t.me/SkycoinBounty](https://t.me/SkycoinBounty)\
+Founded: `15.08.2017`\
+Creator: [icocountdown](https://t.me/AlexanderICO)\
+Admin: [Lawful](https://t.me/Legitimvs) / [K.](https://t.me/Paperstream) / [Moojie](https://t.me/Moojie) / [Professor Kubyashi](https://t.me/ProfessorKubyashi) / [asxtree](https://t.me/asxtree)\
+Mod: [BigOokie](https://t.me/BigOokie)
+
+Do you want to earn some Skycoin without having to buy it? There are numerous open bounties for media production from making videos and advertisements to writing articles, making infographics and memes, translating the numerous whitepapers and official blog posts explaining Skycoin and its associated technologies, helping with the 3D printing work for Skywire robots and other projects, building CX+Fiber dapps in CX Labs, or even getting a job at Skycoin. Help Skycoin, Skywire, and CX gain more footing in the public sphere while also being rewarded for your efforts. Visit the Skycoin Blog’s bounty post for more info and to start earning SKY. It’s also suggested that you simply join the room and read the pinned message for an up to date variety of ways to earn by contributing to the project.
+Earning Skycoin has never been easier!
+***
+</details>
+<details>
+<summary>Skyfleet Bounty</summary>
+
+[t.me/SkyfleetBounty](https://t.me/SkyfleetBounty)\
+Founded: `21.06.2019`\
+Creator: [Lawful](https://t.me/Legitimvs)\
+Admins: [Moojie](https://t.me/Moojie) / [Professor Kubyashi](https://t.me/ProfessorKubyashi)
+
+This space is dedicated to members of Skyfleet who seek others willing to buy or sell services in exchange for Skycoin or Coin Hours. Remember, these are not official Skycoin bounties! Official Skycoin work can be found in [@SkycoinBounty](http://twitter.com/SkycoinBounty) and jobs can be applied for at [skycoin.com/jobs](https://skycoin.com/jobs). Caveat emptor. Buyer (and worker) beware. Request an admin to perform escrow for payment upon work completion unless you already know and trust the other party involved. Help one another and do good works.
+Be reasonable. Be fair. Be safe. Earn Skycoin!
+***
+</details>
+<details>
+<summary>Skycoin Graphics</summary>
+
+[t.me/SkycoinGraphics](https://t.me/SkycoinGraphics)\
+Founded: `10.08.2019`\
+Creator: [Lawful](https://t.me/Legitimvs)\
+Admins: [Moojie](https://t.me/Moojie) / [Professor Kubyashi](https://t.me/ProfessorKubyashi)
+
+This fun channel is dedicated to the ongoing Skycoin Graphics Contests. Every so often a new theme is chosen and the community competes to generate the funniest, highest quality, and relevant pieces of work they can muster. Even some quality songs have been submitted. Infographic contests are held as well in order to ease the spread technical knowledge of the SkySuite consortium and how its many associated technologies work. Winners are ranked by judges or the community and awarded a proportional amount of Skycoin for their efforts. Join up to show off your creative skills. This is where you can find all of the official stock imagery and artwork from the Skycoin team as well as years of art, memes, and infographics made by the global Skyfleet community.
+The previous Skycoin Graphics Contest has now been rolled into the Skycoin Rewards Program, so earning Skycoin has never been more fun or profitable!
+***
+</details>
+<details>
+<summary>Skycoin 3D Printers</summary>
+
+[t.me/Skycoin3DPrint](https://t.me/Skycoin3DPrint)\
+Founded: `27.01.2019`\
+Creator: [Moojie](https://t.me/Moojie)\
+Admin: [Synth](https://t.me/haltingstate) / [Lawful](https://t.me/Legitimvs) / [K.](https://t.me/Paperstream) / [Professor Kubyashi](https://t.me/ProfessorKubyashi)\
+Mods: [Victor](https://t.me/victorcremailh) / [Daniel White](https://t.me/benji241) / [ReV](https://t.me/SkyReV)
+
+This room has been developed into a place for where 3D printers, designers, modelers and engineers can assist with the hardware side of the Skycoin Project. Perhaps the crowning achievement of our 3D printers so far is the [Skywire Battle Bots](https://medium.com/skyfleet-captains-log/skycoin-battle-bots-ef5feff438b6?postPublishedType=initial)! Yes, we know…[insert Skynet joke here]. There’s a test print package, a current bounty document, and a variety of robotics, tools, DIY Skyminer cases, DIY antennae parts, and other bits waiting to be designed. Put your 3D printer to good use and get paid to play with those pricey plastics. Check out [Thingiverse](https://www.thingiverse.com/search?q=skycoin) for a handful of the community’s creations which you can make and put to use today.
+
+Join us here for presentation resources and ideas on how to start a local group of your own. Meet-ups are great ways to branch out, expand your Web-of-Trust, help others get started with Skycoin and Skywire, and learn something new yourself. Get your hands on a PowerPoint presentation in your native language. Find the graphics for flyers, posters, banners, brochures, stickers, and more. Come talk over your plans for a local meet-up with people who have organized and held such meetings before.
+***
+</details>
+<details>
+<summary>Skycoin Ambassadors</summary>
+
+[t.me/SkycoinAmbassador](https://t.me/SkycoinAmbassador)\
+Founded: `24.06.2019`\
+Creator: [Drew MacSkyver](https://t.me/MacSkyver)\
+Admins: [Lawful](https://t.me/Legitimvs) / [Professor Kubyashi](https://t.me/ProfessorKubyashi)
+
+Become a Skycoin Ambassador! Engage in outreach, education, and assistance in getting Skycoin, Skywire, and CX into communities, corporations, and curriculums. Represent your favorite aspect of the SkySuite ecosystem to help spread awareness in your area of technical expertise for rewards.
+Skyfleet wants you!
+***
+</details>
+
+## Fiber Platform
+<details>
+<summary>Skycoin Fiber</summary>
+
+[t.me/SkyLedger](https://t.me/SkyLedger)\
+Founded: `16.12.2017`\
+Admin: [Synth](https://t.me/haltingstate)\
+
+Skycoin Fiber encompasses all projects and dapps which have their own private blockchain and cryptocurrency built & operated using Skycoin technologies. This gives Skycoin’s Fiber platform its infinite scalability and enables free transactions on each chain. Originally, the whole family of projects built on Skycoin technology was called SkyLedger. Since then, that name has been given away for use in referring to a group of unaffiliated Chinese coins which form their own small family within the much broader and global scope of what is now called Skycoin Fiber. Remember, not all Fiber coins or projects can be identified as many are currently not public and even under NDAs. Giving each project its own independent blockchain enables such privacy as a side effect of Fiber’s infinite scalability. Some industrial entities, stealth start-up companies without names or websites, governmental organizations, militaries, banks, NGOs, P3s, and other groups don’t need or want their databases or coins to be public. Just like your traffic on Skywire, your Fiber project can be private as well!
+***
+</details>
+
+### KittyCash
+<details>
+<summary>KittyCash</summary>
+
+[t.me/KittyCash](https://t.me/KittyCash)\
+[kittycash.io](https://kittycash.io)\
+Founded: `15.12.2017`\
+Creator: [Synth](https://t.me/haltingstate)\
+Admins: [_ _](https://t.me/doubleunderscore) / [Atari Jaguar](https://t.me/AtariJaguar) / [Ivan Haidutski](https://t.me/ivan_haidutski)\
+Mods: [Lawful](https://t.me/Legitimvs)
+
+[KittyCash](https://medium.com/u/2f671304bf4?source=post_page-----dd4500072771----------------------) is a non-fungible blockchain asset technology merged with a video game which is currently in development as part of the SkySuite. A breeding and collectible cat game with battling and other mini-games to come. Think of it as the spiritual successor to Crypto Kitties amalgamated with Tamagotchi, NeoPets, and a few others. With its own Fiber blockchain, KittyCash will never congest like its predecessors. Arm, battle, dress, breed, trade, and compete with other users and their cats but especially remember to heal and feed your kitties or you’ll have to kiss them goodbye. KittyCash even has its own hardware device in development so you can take your precious cats with you.
+***
+</details>
+<details>
+<summary>KittyCash Auction</summary>
+
+[t.me/KittyCashAuction](https://t.me/KittyCashAuction)\
+Founded: `25.02.2018`\
+Creator: [_ _](https://t.me/doubleunderscore)\
+Admins: [Lawful](https://t.me/Legitimvs) / [R[KittyCash]](https://t.me/erichkaestner)
+
+The official auction house for Legendary Cats in KittyCash. Discussion free zone. Many Legendary Cats have sold for the equivalent of 1 Bitcoin in Skycoin when the former was trading at over $10,000 USD. Auctions take place in Skycoin. Digital cats are not intended to be investment vehicles. Funds generated from sales go toward continuing development of the KittyCash gaming system.
+***
+</details>
+<details>
+<summary>KittyCash News</summary>
+
+[t.me/Skycoin](https://t.me/Skycoin)\
+Founded: `14.03.2018`
+
+*Announcement channel*. Official news source of the KittyCash project. Unused as of yet. Stay tuned for future updates. KittyCash developers will return soon but their skills are needed elsewhere at the moment.
+***
+</details>
+<details>
+<summary>KittyCash Exchange</summary>
+
+[t.me/KittyCashExchange](https://t.me/KittyCashExchange)\
+Founded: `18.03.2017`\
+Creator: [_ _](https://t.me/doubleunderscore)\
+Admin: [R[KittyCash]](https://t.me/erichkaestner)
+
+A trading and auction house for regular KittyCash cats between users using Skycoin. See a cat you’d like? Step on up and place your bets.
+***
+</details>
+<details>
+<summary>KittyCash Root Group</summary>
+
+[t.me/KittyCashTinder](https://t.me/KittyCashTinder)\
+Founded: `05.06.2018`\
+Creator: [Moojie](https://t.me/Moojie)\
+Admin: [_ _](https://t.me/doubleunderscore)\
+Mod: [Alex](https://t.me/Beast101)
+
+A group dedicated to arranging KittyCash breeding sessions between user’s digital cats. A great way to try to get the traits you want out of your cats and resell them or their offspring on the open market.
+***
+</details>
+
+### My Daily Life (MDL) Talent Hub (EN)
+<details>
+<summary>MDL Talent Hub (EN)</summary>
+
+[t.me/MDL_Talent_Hub](https://t.me/MDL_Talent_Hub)\
+[mdl.life](https://mdl.life)\
+[mdl.wtf](https://mdl.wtf)\
+Founded: `10.11.2017`\
+Creator: [Dimitry Doronin](https://t.me/Dimitry_Doronin)\
+Admins: [morphium](https://t.me/morphium_h) / [Nastya Masalova](https://t.me/NastyaMas) / [Nathan Horn](https://t.me/nathanhorn)
+
+[MDL](https://mdl.life/), or [My Daily Life](https://medium.com/skycoin/my-daily-life-2c7de0b801e3), has several Telegram chats, this being its main and English language one. A system for talent sourcing, performers and artists are able to independently advertise and sell their skill sets at their own rates to venues and event organizers in a manner which eliminates many of the issues typical to the industry. MDL was the first organization to gain a live video interview with Synth, Skycoin’s co-founder and public face, when he revealed himself to the world. MDL isn’t just for actors, models, dancers, and musicians in the entertainment sector. Anyone who wishes to monetize their hobby and skills, from writers and painters to carpenters and sculptors, can find a space to make themselves known.
+***
+</details>
+
+### Solar Bankers
+<details>
+<summary>Solar Bankers (SLB)</summary>
+
+[t.me/SolarBankersICO](https://t.me/SolarBankersICO)\
+[solarbankers.com](https://solarbankers.com)\
+Founded: `08.08.2017`\
+Creator: [Solar Bankers](https://t.me/SolarBankersTelegram)\
+Admins: [Nelli Oleksandivna](https://t.me/n_oleksandrivna)\
+Mods: [Jialee](https://t.me/Gumler)
+
+Solar Bankers is currently the most developed of the publicly disclosed microgrid and energy utility projects in Skycoin Fiber’s ecosystem. SLB also offers hardware products. They are producing a range of models of newly patented solar panels, including their photovoltaic Solarnode. Users can generate and resell electricity to one another across microgrids using SLB.
+***
+</details>
+<details>
+<summary>Solar Bankers Trader</summary>
+
+[t.me/SolarBankersTrader](https://t.me/SolarBankersTrader)\
+Founded: `15.04.2018`\
+Creator: [Solar Bankers](https://t.me/SolarBankersTelegram)\
+
+The Solar Bankers price speculation channel and trading room for arranging peer-to-peer deals with SLB. You are advised to ask for escrow services. Any direct deals are done entirely at your own risk. For top security in your trades, use the exchanges.
+***
+</details>
