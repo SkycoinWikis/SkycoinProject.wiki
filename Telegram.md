@@ -152,7 +152,7 @@ Now with SkyPackages you can find technical support for your inquiries regarding
 <details>
 <summary>Skycoin Dev Travis</summary>
 
-[t.me/skycoindevtravis](https://t.me/SkycoinTrading)\
+[t.me/skycoindevtravis](https://t.me/skycoindevtravis)\
 Founded: `17.04.2018`
 
 A tool for the more technically inclined and developers. Automated [Travis CI](http://travis-ci.org/) notices are posted here to aid in Skycoin’s development. If you are skilled in Go/Golang then feel free to join up, follow the work, and help where able.
