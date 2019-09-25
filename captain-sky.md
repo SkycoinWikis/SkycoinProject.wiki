@@ -9,7 +9,7 @@ Check out his [Twitter](https://twitter.com/isidore_mbuma)
 
 ## #1 Captain SKY
 
-![Comic #1](https://pbs.twimg.com/media/ECZt5URWwAAe_5I.jpg:large)
+[![Comic #1](https://pbs.twimg.com/media/ECZt5URWwAAe_5I.jpg:large)](https://pbs.twimg.com/media/ECZt5URWwAAe_5I.jpg:large)
 
 ## #2 The Skywallet
 
