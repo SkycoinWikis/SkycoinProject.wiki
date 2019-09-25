@@ -1,5 +1,5 @@
 ![CapSky](../../Images/blob/master/headers/capsky.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » **Captain SKY**
+[**HOME**](../../SkycoinProject/wiki) » **CAPTAIN SKY**
 
 #  Captain SKY - Comics
 
