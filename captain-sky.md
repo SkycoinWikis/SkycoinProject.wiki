@@ -26,3 +26,7 @@ Check out his [Twitter](https://twitter.com/isidore_mbuma) or [Instagram](https:
 ## #5 Coin Hours
 
 [![Comic #5](https://pbs.twimg.com/media/EFTKcUXXYAERX3m.jpg:large)](https://pbs.twimg.com/media/EFTKcUXXYAERX3m.jpg:large)
+
+## #6 Skywire vs. ISPs
+
+[![Comic #5](https://pbs.twimg.com/media/EFYG-bRX4AAqiic.jpg:large)](https://pbs.twimg.com/media/EFYG-bRX4AAqiic.jpg:large)
