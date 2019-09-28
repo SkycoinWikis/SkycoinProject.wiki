@@ -23,6 +23,10 @@ Skywallet Dev Kit\
 [Workshops](#workshops)\
 [Meetups](#meetups)
 ***
+**Merchandise**\
+Logos, Stickers, Wallpaper\
+Merchandise Shop
+***
 [**Media**](./#media)\
 [**Partnerships**](./#partnerships)\
 [**Social Networks**](./#social-networks)\
