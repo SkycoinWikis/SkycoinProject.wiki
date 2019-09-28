@@ -30,3 +30,7 @@ Check out his [Twitter](https://twitter.com/isidore_mbuma) or [Instagram](https:
 ## #6 Skywire vs. ISPs
 
 [![Comic #5](https://pbs.twimg.com/media/EFYG-bRX4AAqiic.jpg:large)](https://pbs.twimg.com/media/EFYG-bRX4AAqiic.jpg:large)
+
+## #7 Doomsday
+
+[![Comic #5](https://pbs.twimg.com/media/EFebowaXYAAX_9_.jpg:large)](https://pbs.twimg.com/media/EFebowaXYAAX_9_.jpg:large)
