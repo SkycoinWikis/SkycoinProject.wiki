@@ -24,8 +24,8 @@ Skywallet Dev Kit\
 [Meetups](#meetups)
 ***
 **Merchandise**\
-Logos, Stickers, Wallpaper\
-Merchandise Shop
+[Logos, Stickers, Wallpaper](./brand)\
+[Merchandise Shops](./merch-shops)
 ***
 [**Media**](./#media)\
 [**Partnerships**](./#partnerships)\
