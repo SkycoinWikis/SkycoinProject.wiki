@@ -23,9 +23,11 @@ Skywallet Dev Kit\
 [Workshops](#workshops)\
 [Meetups](#meetups)
 ***
-**Merchandise**\
-[Logos, Stickers, Wallpaper](./brand)\
-[Merchandise Shops](./merch-shops)
+**Merchandise & More**\
+[Logos, Wallpaper, ...]\
+[Merchandise Shops]\
+[$SKY Exchanges](../../Skycoin/wiki/exchanges)
+$SCH Exchanges
 ***
 [**Media**](./#media)\
 [**Partnerships**](./#partnerships)\
