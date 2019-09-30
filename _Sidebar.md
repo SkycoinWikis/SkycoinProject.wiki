@@ -27,7 +27,8 @@ Skywallet Dev Kit\
 [Logos, Wallpaper, ...](./brand)\
 Merchandise Shops\
 [$SKY Exchanges](../../Skycoin/wiki/exchanges)\
-$SCH Exchanges
+$SCH Exchanges\
+Buy with $SKY / $SCH
 ***
 [**Media**](./#media)\
 [**Partnerships**](./#partnerships)\
