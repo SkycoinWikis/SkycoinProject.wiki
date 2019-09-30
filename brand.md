@@ -38,6 +38,6 @@ Here you have got a small collection of all the Skycoin stickers made by the com
 
 ## Wallpapers
 
-<a href="https://bitcoinist.com/wp-content/uploads/2017/11/skycoin-wallpaper-pr-cover.jpg"><img src="https://bitcoinist.com/wp-content/uploads/2017/11/skycoin-wallpaper-pr-cover.jpg" alt="Wallpaper1" width="250" height="150"></a>
-<a href="https://cdn-images-1.medium.com/max/2000/1*Npwm1fZj5oWAb-kthJGqVA.png"><img src="https://cdn-images-1.medium.com/max/2000/1*Npwm1fZj5oWAb-kthJGqVA.png" alt="Wallpaper2" width="250" height="150"></a>
-<a href="https://cdn-images-1.medium.com/max/2000/1*U0eepK5qwA6J6AQGzUYcGw.png"><img src="https://cdn-images-1.medium.com/max/2000/1*U0eepK5qwA6J6AQGzUYcGw.png" alt="Wallpaper3" width="250" height="150"></a>
+<a href="https://bitcoinist.com/wp-content/uploads/2017/11/skycoin-wallpaper-pr-cover.jpg"><img src="https://bitcoinist.com/wp-content/uploads/2017/11/skycoin-wallpaper-pr-cover.jpg" alt="Wallpaper1" width="240" height="150"></a>
+<a href="https://cdn-images-1.medium.com/max/2000/1*Npwm1fZj5oWAb-kthJGqVA.png"><img src="https://cdn-images-1.medium.com/max/2000/1*Npwm1fZj5oWAb-kthJGqVA.png" alt="Wallpaper2" width="240" height="150"></a>
+<a href="https://cdn-images-1.medium.com/max/2000/1*U0eepK5qwA6J6AQGzUYcGw.png"><img src="https://cdn-images-1.medium.com/max/2000/1*U0eepK5qwA6J6AQGzUYcGw.png" alt="Wallpaper3" width="240" height="150"></a>
