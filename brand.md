@@ -28,7 +28,7 @@ Download the official Skycoin logos [here](https://downloads.skycoin.com/brandin
 
 Here you have got a small collection of all the Skycoin stickers made by the community.
 
-|Sticker|png|svg|
+|sticker|pixel|vector|
 |:--|:--|:--|
 |<img src="https://raw.githubusercontent.com/4rchim3d3s/logos/master/Skywire.png" alt="Skywire Available Here" width="100" height="100">|[.png](https://github.com/4rchim3d3s/logos/blob/master/Skywire.png)|[.svg](https://github.com/4rchim3d3s/logos/blob/master/Skywire-1.svg)|
 
