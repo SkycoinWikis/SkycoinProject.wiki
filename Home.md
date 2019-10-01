@@ -48,7 +48,7 @@ Join the [Skycoin Meetups Telegram Group](https://t.me/SkycoinMeetups) for more 
 
 <a href="https://twitter.com/LBank_Exchange/status/1161952890262413312"> <img src="https://pbs.twimg.com/media/ECAK6EsU8AELlA8.jpg" height="150"></a>
 <a href="https://twitter.com/blockchain_nyc/status/1175770772951973888"> <img src="https://pbs.twimg.com/media/EFEB4XlWsAAfEcv.jpg" height="150"></a>
-<a href="https://miro.medium.com/max/1251/1*C_rHf13Uwyg6shcR981vaw.png"> <img src="https://miro.medium.com/max/1251/1*C_rHf13Uwyg6shcR981vaw.png" height="150"></a>
+<a href="https://medium.com/skycoin/skycoin-partners-with-jiangxi-university-of-software-professionals-3c886e3080e5"> <img src="https://miro.medium.com/max/1251/1*C_rHf13Uwyg6shcR981vaw.png" height="150"></a>
 
 <a id="social-networks"> <img  src="../../Images/blob/master/banners/social-networks.png?raw=true" alt="Social Networks"> </a>
 
