@@ -37,6 +37,7 @@ Here you have got a small collection of all the Skycoin stickers made by the com
 |<img src="https://raw.githubusercontent.com/4rchim3d3s/logos/master/Skywire.png" alt="Skywire Available Here" width="100" height="100">|[.png](https://github.com/4rchim3d3s/logos/blob/master/Skywire.png)|[.svg](https://github.com/4rchim3d3s/logos/blob/master/Skywire-1.svg)|
 
 ## Wallpapers
+### Desktop
 
 <a href="https://bitcoinist.com/wp-content/uploads/2017/11/skycoin-wallpaper-pr-cover.jpg"><img src="https://bitcoinist.com/wp-content/uploads/2017/11/skycoin-wallpaper-pr-cover.jpg" alt="Wallpaper1" width="220" height="140"></a>
 <a href="https://cdn-images-1.medium.com/max/2000/1*Npwm1fZj5oWAb-kthJGqVA.png"><img src="https://cdn-images-1.medium.com/max/2000/1*Npwm1fZj5oWAb-kthJGqVA.png" alt="Wallpaper2" width="220" height="140"></a>
@@ -44,3 +45,5 @@ Here you have got a small collection of all the Skycoin stickers made by the com
 <a href="https://miro.medium.com/max/2048/1*k6V2a_atkjfseBerlQD9qg.jpeg"><img src="https://miro.medium.com/max/2048/1*k6V2a_atkjfseBerlQD9qg.jpeg" alt="Wallpaper4" width="220" height="140"></a>
 <a href="https://miro.medium.com/max/1920/1*REvF6mc8lgLlx7UrqsS3Sw.png"><img src="https://miro.medium.com/max/1920/1*REvF6mc8lgLlx7UrqsS3Sw.png" alt="Wallpaper5" width="220" height="140"></a>
 <a href="https://raw.githubusercontent.com/4rchim3d3s/logos/master/wallpaper/Skycoin_wp1.png"><img src="https://raw.githubusercontent.com/4rchim3d3s/logos/master/wallpaper/Skycoin_wp1.png" alt="Wallpaper5" width="220" height="140"></a>
+
+### Mobile
