@@ -36,7 +36,7 @@ Here you have got a small collection of all the Skycoin stickers made by the com
 |:--|:--|:--|
 |<img src="https://raw.githubusercontent.com/4rchim3d3s/logos/master/Skywire.png" alt="Skywire Available Here" width="100" height="100">|[.png](https://github.com/4rchim3d3s/logos/blob/master/Skywire.png)|[.svg](https://github.com/4rchim3d3s/logos/blob/master/Skywire-1.svg)|
 
-## Wallpapers
+## Wallpaper
 ### Desktop
 
 <a href="https://bitcoinist.com/wp-content/uploads/2017/11/skycoin-wallpaper-pr-cover.jpg"><img src="https://bitcoinist.com/wp-content/uploads/2017/11/skycoin-wallpaper-pr-cover.jpg" alt="Wallpaper1" width="220" height="140"></a>
