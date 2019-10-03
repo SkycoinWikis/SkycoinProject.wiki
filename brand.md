@@ -34,7 +34,12 @@ Here you have got a small collection of all the Skycoin stickers made by the com
 
 |sticker|pixel|vector|
 |:--|:--|:--|
-|<img src="https://raw.githubusercontent.com/4rchim3d3s/logos/master/Skywire.png" alt="Skywire Available Here" width="100" height="100">|[.png](https://github.com/4rchim3d3s/logos/blob/master/Skywire.png)|[.svg](https://github.com/4rchim3d3s/logos/blob/master/Skywire-1.svg)|
+|<img src="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/sticker/Skywire-sticker-blank.png" alt="Skywire blank" width="100" height="100">|[.png](https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/sticker/Skywire-sticker-blank.png)|.svg|
+|<img src="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/sticker/Skywire-sticker-available-here.png" alt="Skywire Available Here" width="100" height="100">|[.png](https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/sticker/available-here.png)|.svg|
+|<img src="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/sticker/Skywire-sticker-all-%23.png" alt="Skywire all #" width="100" height="100">|[.png](https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/sticker/Skywire-sticker-all-%23.png)|.svg|
+|<img src="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/sticker/Skywire-sticker-dyi-isp.png" alt="Skywire dyi isp" width="100" height="100">|[.png](https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/sticker/Skywire-sticker-dyi-isp.png)|.svg|
+|<img src="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/sticker/Skywire-sticker-encrypted-internet.png" alt="Skywire encrypted internet" width="100" height="100">|[.png](https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/sticker/Skywire-sticker-all-encrypted-internet.png)|.svg|
+|<img src="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/sticker/Skywire-sticker-more Info.png" alt="Skywire more Info" width="100" height="100">|[.png](https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/sticker/Skywire-sticker-more%20Info.png)|.svg|
 
 ## Wallpaper
 ### Desktop
@@ -44,7 +49,8 @@ Here you have got a small collection of all the Skycoin stickers made by the com
 <a href="https://cdn-images-1.medium.com/max/2000/1*U0eepK5qwA6J6AQGzUYcGw.png"><img src="https://cdn-images-1.medium.com/max/2000/1*U0eepK5qwA6J6AQGzUYcGw.png" alt="Wallpaper3" width="220" height="140"></a>
 <a href="https://miro.medium.com/max/2048/1*k6V2a_atkjfseBerlQD9qg.jpeg"><img src="https://miro.medium.com/max/2048/1*k6V2a_atkjfseBerlQD9qg.jpeg" alt="Wallpaper4" width="220" height="140"></a>
 <a href="https://miro.medium.com/max/1920/1*REvF6mc8lgLlx7UrqsS3Sw.png"><img src="https://miro.medium.com/max/1920/1*REvF6mc8lgLlx7UrqsS3Sw.png" alt="Wallpaper5" width="220" height="140"></a>
-<a href="https://raw.githubusercontent.com/4rchim3d3s/logos/master/wallpaper/Skycoin_wp1.png"><img src="https://raw.githubusercontent.com/4rchim3d3s/logos/master/wallpaper/Skycoin_wp1.png" alt="Wallpaper5" width="220" height="140"></a>
-<a href="../../Images/master/brands/wallpaper/desktop/4k_coin_in_the_clouds.png?raw=true"><img src="../../Images/master/brands/wallpaper/desktop/4k_coin_in_the_clouds.png?raw=true" alt="Wallpaper6" width="220" height="140"></a>
+<a href="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/desktop/white_cloud.png"><img src="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/desktop/white_cloud.png" alt="Wallpaper5" width="220" height="140"></a>
+<a href="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/desktop/4k_coin_in_the_clouds.png"><img src="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/desktop/4k_coin_in_the_clouds.png" alt="Wallpaper6" width="220" height="140"></a>
+<a href="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/desktop/mobile_wallet.jpg"><img src="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/desktop/mobile_wallet.jpg" alt="Wallpaper5" width="220" height="140"></a>
 
 ### Mobile
