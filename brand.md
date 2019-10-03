@@ -45,5 +45,6 @@ Here you have got a small collection of all the Skycoin stickers made by the com
 <a href="https://miro.medium.com/max/2048/1*k6V2a_atkjfseBerlQD9qg.jpeg"><img src="https://miro.medium.com/max/2048/1*k6V2a_atkjfseBerlQD9qg.jpeg" alt="Wallpaper4" width="220" height="140"></a>
 <a href="https://miro.medium.com/max/1920/1*REvF6mc8lgLlx7UrqsS3Sw.png"><img src="https://miro.medium.com/max/1920/1*REvF6mc8lgLlx7UrqsS3Sw.png" alt="Wallpaper5" width="220" height="140"></a>
 <a href="https://raw.githubusercontent.com/4rchim3d3s/logos/master/wallpaper/Skycoin_wp1.png"><img src="https://raw.githubusercontent.com/4rchim3d3s/logos/master/wallpaper/Skycoin_wp1.png" alt="Wallpaper5" width="220" height="140"></a>
+<a href="../../Images/master/brands/wallpaper/desktop/4k_coin_in_the_clouds.png"><img src="../../Images/master/brands/wallpaper/desktop/4k_coin_in_the_clouds.png" alt="Wallpaper6" width="220" height="140"></a>
 
 ### Mobile
