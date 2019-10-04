@@ -54,3 +54,5 @@ Here you have got a small collection of all the Skycoin stickers made by the com
 <a href="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/desktop/mobile_wallet.jpg"><img src="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/desktop/mobile_wallet.jpg" alt="Wallpaper5" width="220" height="140"></a>
 
 ### Mobile
+
+<a href="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/mobile/Skycoin-white-cloud.png"><img src="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/mobile/Skycoin-white-cloud.png" alt="Wallpaper5" height="140"></a>
