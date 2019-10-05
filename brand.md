@@ -55,4 +55,7 @@ Here you have got a small collection of all the Skycoin stickers made by the com
 
 ### Mobile
 
-<a href="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/mobile/Skycoin-white-cloud.png"><img src="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/mobile/Skycoin-white-cloud.png" alt="Wallpaper5" height="140"></a>
+<a href="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/mobile/Skycoin-white-cloud.png"><img src="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/mobile/Skycoin-white-cloud.png" alt="mobile-skycoin-white-cloud" height="140"></a>
+<a href="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/mobile/Skycoin-white-cloud-full.png"><img src="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/mobile/Skycoin-white-cloud-full.png" alt="mobile-skycoin-white-cloud-full" height="140"></a>
+<a href="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/mobile/Skycoin-blue-cloud.png"><img src="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/mobile/Skycoin-blue-cloud.png" alt="mobile-skycoin-blue-cloud" height="140"></a>
+<a href="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/mobile/Skycoin-blue-cloud-full.png"><img src="https://raw.githubusercontent.com/SkycoinWikis/Images/master/brands/wallpaper/mobile/Skycoin-blue-cloud-full.png" alt="mobile-skycoin-blue-cloud-full" height="140"></a>
