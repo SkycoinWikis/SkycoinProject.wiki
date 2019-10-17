@@ -7,6 +7,7 @@
 
 * [Skyminer](#skyminer)
 * [Skywallet](#skywallet)
+* [Skywallet Hardware Dev Kit](#skywallet-hardware-dev-kit)
 * [Antennas](#antennas)
 
 ## Skyminer
@@ -29,6 +30,17 @@ A Skyminer is the backbone of Skywire. Each Skyminer, consisting of at least one
 </details>
 
 [To the Skywallet wiki ->](../../HardwareWallet/wiki)
+
+## Skywallet Hardware Dev Kit
+
+<details>
+<summary>What is the Skywallet Hardware Dev Kit?</summary>
+
+> Text about Hardware Wallet Dev Kit and link to the wiki site
+
+</details>
+
+[To the Skywallet HDK wiki ->](../../HardwareWalletDevKit/wiki)
 
 ## Antennas
 
