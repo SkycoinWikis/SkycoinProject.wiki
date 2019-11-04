@@ -29,8 +29,24 @@ Check out his [Twitter](https://twitter.com/isidore_mbuma) or [Instagram](https:
 
 ## #6 Skywire vs. ISPs
 
-[![Comic #5](https://pbs.twimg.com/media/EFYG-bRX4AAqiic.jpg:large)](https://pbs.twimg.com/media/EFYG-bRX4AAqiic.jpg:large)
+[![Comic #6](https://pbs.twimg.com/media/EFYG-bRX4AAqiic.jpg:large)](https://pbs.twimg.com/media/EFYG-bRX4AAqiic.jpg:large)
 
 ## #7 Doomsday
 
-[![Comic #5](https://pbs.twimg.com/media/EFebowaXYAAX_9_.jpg:large)](https://pbs.twimg.com/media/EFebowaXYAAX_9_.jpg:large)
+[![Comic #7](https://pbs.twimg.com/media/EFebowaXYAAX_9_.jpg:large)](https://pbs.twimg.com/media/EFebowaXYAAX_9_.jpg:large)
+
+## #8 Doctor Ether
+
+[![Comic #8](https://pbs.twimg.com/media/EH9DIpvWsAAyqGT.jpg:large)](https://pbs.twimg.com/media/EH9DIpvWsAAyqGT.jpg:large)
+
+## #9 Doctor Ether is back!
+
+[![Comic #9](https://pbs.twimg.com/media/EH9Na_ZXkAAZ3MI.jpg:large)](https://pbs.twimg.com/media/EH9Na_ZXkAAZ3MI.jpg:large)
+
+## #10 The birth of Captain SKY
+
+[![Comic #10](https://pbs.twimg.com/media/EIAqGbKXUAEGe85.jpg:large)](https://pbs.twimg.com/media/EIAqGbKXUAEGe85.jpg:large)
+
+## #11 The Evil BodgaBrothers
+
+[![Comic #11](https://pbs.twimg.com/media/EIAqv-3X0AMcCyd.jpg:large)](https://pbs.twimg.com/media/EIAqv-3X0AMcCyd.jpg:large)
