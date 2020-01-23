@@ -4,7 +4,7 @@
 Here you can find all you have to know about the Projects and Products of the SkycoinProject.
 If you have further questions, you are always welcomed on [Telegram](https://t.me/Sykycoin) and [Reddit](https://www.reddit.com/r/skycoin/).
 
-[Roadmap of the SkycoinProject](./Roadmap)
+<!--[Roadmap of the SkycoinProject](./Roadmap)-->
 
 <a id="Software"> <img  src="../../Images/blob/master/banners/software.png?raw=true" alt="Software"> </a>
 
