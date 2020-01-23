@@ -38,4 +38,4 @@ Buy with $SKY / $SCH
 ***
 [**Store**](https://store.skycoin.com)\
 [**Website**](https://skycoincom)\
-[**Organisation & Contact**](./#organisation-&-contact)
+[**Organisation & Contact**](contact@skycoin.com)
