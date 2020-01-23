@@ -20,6 +20,7 @@ Fiber\
 ***
 **Other Projects**\
 [Captain SKY - Comics](./captain-sky)\
+[Telegram skytipbot](https://t.me/skytipbot)\
 [Workshops](#workshops)\
 [Meetups](#meetups)
 ***
