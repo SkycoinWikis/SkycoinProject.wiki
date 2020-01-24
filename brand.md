@@ -22,7 +22,7 @@ Download the official Skycoin font [here](https://downloads.skycoin.com/branding
 
 ## Official Logos
 
-Download the official Skycoin logos [here](https://downloads.skycoin.com/branding/Skycoin-Sans.zip)
+Download the official Skycoin logos [here](https://downloads.skycoin.com/branding/Skycoin-Logos.zip)
 
 ### Icon & Cloud
 
