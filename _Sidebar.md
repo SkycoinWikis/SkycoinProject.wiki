@@ -11,7 +11,7 @@
 Fiber\
 [Skywire](../../Skywire/wiki)\
 [CXO](../../CXO/wiki)\
-**CXO 2.0**\
+CXO 2.0\
 [dmsg](../../dmsg/wiki)
 ***
 [**Hardware**](./hardware)\
