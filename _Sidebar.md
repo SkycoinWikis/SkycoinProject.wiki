@@ -1,3 +1,4 @@
+[Skycoin-Logo](../../Images/blob/master/Skycoin-Cloud-BB-Horizontal.png.png?raw=true)
 [**HOME**](./)
 ***
 [**Github-Repository**](https://githubcom/SkycoinProject)
