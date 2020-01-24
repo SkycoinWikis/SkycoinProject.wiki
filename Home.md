@@ -18,7 +18,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 
 ### Captain SKY - Comics
 
-[Read the comics of Captain SKY](./captain-sky)
+[Read the Comics of Captain SKY](./captain-sky)
 
 ### Workshops
 
