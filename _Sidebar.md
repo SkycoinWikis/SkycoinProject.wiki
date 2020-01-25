@@ -7,8 +7,7 @@
 [**FAQ**](./FAQ)
 ***
 [**Software**](./software)\
-[Skycoin](../../Skycoin/wiki)\
-Fiber\
+[Skycoin](../../Skycoin/wiki) (& Fiber-Platform)\
 [Skywire](../../Skywire/wiki)\
 [CX](../../CX/wiki)\
 [CXFX](../../CXFX/wiki)\
