@@ -14,8 +14,8 @@ Fiber\
 [CXFX](../../CXFX/wiki)\
 [CXO](../../CXO/wiki)\
 CXO 2.0\
-[dmsg](../../dmsg/wiki)
-SkyDEX\
+[dmsg](../../dmsg/wiki)\
+SkyDEX
 ***
 [**Hardware**](./hardware)\
 [Skyminer](../../Skyminer/wiki)\
