@@ -15,12 +15,14 @@ Fiber\
 [CXO](../../CXO/wiki)\
 CXO 2.0\
 [dmsg](../../dmsg/wiki)
+SkyDEX\
 ***
 [**Hardware**](./hardware)\
 [Skyminer](../../Skyminer/wiki)\
 [Skywallet](../../HardwareWallet/wiki)\
 [Skywallet Hardware Dev Kit](../../HardwareWalletDevKit/wiki)\
-[Antennas](../../Antennas/wiki)
+[Antennas](../../Antennas/wiki)\
+Skyphone
 ***
 **Other Projects**\
 [Captain SKY - Comics](./captain-sky)\
