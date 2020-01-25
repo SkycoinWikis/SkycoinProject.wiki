@@ -7,10 +7,11 @@
 [**FAQ**](./FAQ)
 ***
 [**Software**](./software)\
-[CX](../../CX/wiki)\
 [Skycoin](../../Skycoin/wiki)\
 Fiber\
 [Skywire](../../Skywire/wiki)\
+[CX](../../CX/wiki)\
+[CXFX}(../../CXFX/wiki)\
 [CXO](../../CXO/wiki)\
 CXO 2.0\
 [dmsg](../../dmsg/wiki)
