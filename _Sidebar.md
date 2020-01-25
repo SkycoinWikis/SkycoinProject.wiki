@@ -11,7 +11,7 @@
 Fiber\
 [Skywire](../../Skywire/wiki)\
 [CX](../../CX/wiki)\
-[CXFX}(../../CXFX/wiki)\
+[CXFX](../../CXFX/wiki)\
 [CXO](../../CXO/wiki)\
 CXO 2.0\
 [dmsg](../../dmsg/wiki)
