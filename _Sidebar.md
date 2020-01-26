@@ -24,6 +24,7 @@ SkyDEX
 Skyphone
 ***
 **Other Projects**\
+[Anti-Fud-Campaign](https://www.skyfud.com/)\
 [Captain SKY - Comics](./captain-sky)\
 [Telegram skytipbot](https://t.me/skytipbot)\
 [Workshops](#workshops)\
