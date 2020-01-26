@@ -45,4 +45,4 @@ Buy with $SKY / $SCH
 [**Website**](https://skycoincom)\
 [**Organisation & Contact**](mailto:contact@skycoin.com)
 ***
-[![HitCount](http://hits.dwyl.io/4rchim3d3s/SkycoinWikis/SkycoinProject/wiki.svg)](http://hits.dwyl.io/4rchim3d3s/SkycoinWikis/SkycoinProject/wiki)
+[![HitCount](http://hits.dwyl.io/SkycoinWikis/SkycoinProject/wiki.svg)](http://hits.dwyl.io/SkycoinWikis/SkycoinProject/wiki)
