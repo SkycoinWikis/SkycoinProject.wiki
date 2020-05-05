@@ -28,7 +28,8 @@ Skyphone
 [Captain SKY - Comics](./captain-sky)\
 [Skywug-Forum](https://skywug.net/forum/)\
 [Workshops](#workshops)\
-[Meetups](#meetups)\
+[Meetups](#meetups)
+
 **Telegram Specials**\
 [skytipbot](https://t.me/skytipbot)\
 [skywagerbot](https://t.me/@skywagerbot)\
