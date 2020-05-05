@@ -4,7 +4,8 @@
 [**Github-Repository**](https://githubcom/SkycoinProject)
 ***
 <!--[**Roadmap**](./Roadmap)\-->
-[**FAQ**](./FAQ)
+[**FAQ**](./FAQ)\
+**MANUALS**
 ***
 [**Software**](./software)\
 [Skycoin](../../Skycoin/wiki) with Fiber-Platform\
