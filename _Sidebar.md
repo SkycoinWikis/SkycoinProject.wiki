@@ -26,12 +26,13 @@ Skyphone
 **Other Projects**\
 [Anti-Fud-Campaign](https://www.skyfud.com/)\
 [Captain SKY - Comics](./captain-sky)\
-[Telegram skytipbot](https://t.me/skytipbot)\
-[Telegram skywagerbot](https://t.me/@skywagerbot)\
-[Telegram skypalace](https://t.me/skycoinpalace)\
 [Skywug-Forum](https://skywug.net/forum/)\
 [Workshops](#workshops)\
-[Meetups](#meetups)
+[Meetups](#meetups)\
+**Telegram Specials**\
+[skytipbot](https://t.me/skytipbot)\
+[skywagerbot](https://t.me/@skywagerbot)\
+[skypalace](https://t.me/skycoinpalace)
 ***
 **Merchandise & More**\
 [Logos, Wallpaper, ...](./brand)\
