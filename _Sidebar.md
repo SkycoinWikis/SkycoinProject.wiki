@@ -27,6 +27,8 @@ Skyphone
 [Anti-Fud-Campaign](https://www.skyfud.com/)\
 [Captain SKY - Comics](./captain-sky)\
 [Telegram skytipbot](https://t.me/skytipbot)\
+[Telegram skywagerbot](https://t.me/@skywagerbot)\
+[Telegram skypalace](https://t.me/skycoinpalace)\
 [Skywug-Forum](https://skywug.net/forum/)\
 [Workshops](#workshops)\
 [Meetups](#meetups)
