@@ -45,7 +45,7 @@ Join the [Skycoin Meetups Telegram Group](https://t.me/SkycoinMeetups) for more 
 
 <a id="media"> <img  src="../../Images/blob/master/banners/media.png?raw=true" alt="Media"> </a>
 
-> Here we will list all relevant media mentionings.
+[Cointelegraph: Bitcoin Is a Digital Asset Says Intermediate People's Court in China](https://cointelegraph.com/news/bitcoin-is-a-digital-asset-says-intermediate-peoples-court-in-china) - [more Info ...](https://medium.com/@cryptofray/total-vindication-for-skycoin-founder-in-kidnapping-case-ef7fdac2c914)
 
 <a id="partnerships"> <img  src="../../Images/blob/master/banners/partnerships.png?raw=true" alt="Partnerships"> </a>
 
