@@ -32,8 +32,9 @@ Skyphone
 
 **Telegram Specials**\
 [skytipbot](https://t.me/skytipbot)\
-[skywagerbot](https://t.me/@skywagerbot)\
-[skypalace](https://t.me/skycoinpalace)
+[skywagerbot](https://t.me/skywagerbot)\
+[skypalace](https://t.me/skycoinpalace)\
+[moojiebetbot](https://t.me/MoojieBetBot)
 ***
 **Merchandise & More**\
 [Logos, Wallpaper, ...](./brand)\
