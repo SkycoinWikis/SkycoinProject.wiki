@@ -30,7 +30,7 @@ Skyphone
 [Workshops](#workshops)\
 [Meetups](#meetups)
 
-**Telegram Specials**\
+**Telegram Specials/Bots**\
 [skytipbot](https://t.me/skytipbot)\
 [skywagerbot](https://t.me/skywagerbot)\
 [skypalace](https://t.me/skycoinpalace)\
