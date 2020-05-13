@@ -11,10 +11,10 @@
 [Skywire](../../Skywire/wiki)\
 [CX](../../CX/wiki)\
 [CXFX](../../CXFX/wiki)\
-<!--[CXO](../../CXO/wiki)\-->
 [CXO 2.0](../../CXO2/wiki)\
 [dmsg](../../dmsg/wiki)\
 SkyDEX
+<!--[CXO](../../CXO/wiki)\-->
 ***
 [**Hardware**](./hardware)\
 [Skyminer](../../Skyminer/wiki)\
