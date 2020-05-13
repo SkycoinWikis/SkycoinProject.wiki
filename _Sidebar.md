@@ -2,6 +2,7 @@
 [**HOME**](./)
 ***
 [**Github-Repository**](https://githubcom/SkycoinProject)
+[**Roadmap**](https://github.com/orgs/SkycoinProject/projects)
 ***
 <!--[**Roadmap**](./Roadmap)\-->
 [**FAQ**](./FAQ)
