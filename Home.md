@@ -28,10 +28,10 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 
 Join the [Skycoin Meetups Telegram Group](https://t.me/SkycoinMeetups) for more information.
 
-* ~~Thursday, Oct 17th 6-8pm at the New York City Blockchain Center~~
-* ~~Saturday, Oct 19th   4pm at the Cryptospace Los Angeles~~
-* ~~Thursday, Dec  5th 6-8pm at the New York City Blockchain Center~~
-* ~~Saturday, Dec  7th   4pm at the Cryptospace Los Angeles~~
+* ~~Thursday, 2019 Oct 17th 6-8pm at the New York City Blockchain Center~~
+* ~~Saturday, 2019 Oct 19th   4pm at the Cryptospace Los Angeles~~
+* ~~Thursday, 2019 Dec  5th 6-8pm at the New York City Blockchain Center~~
+* ~~Saturday, 2019 Dec  7th   4pm at the Cryptospace Los Angeles~~
 
 <a id="skycoin-news"> <img  src="../../Images/blob/master/banners/skycoin-news.png?raw=true" alt="Skycoin News"> </a>
 
