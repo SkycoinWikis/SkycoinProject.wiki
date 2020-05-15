@@ -45,6 +45,7 @@ $SCH Exchanges\
 Buy with $SKY / $SCH
 ***
 [**Media**](./#media)\
+[Videos](./videos)\
 [**Partnerships**](./#partnerships)\
 [**Social Networks**](./#social-networks)\
 [Telegram Groups](./Telegram)
