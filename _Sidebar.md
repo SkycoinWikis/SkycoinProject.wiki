@@ -23,7 +23,8 @@ KittiCash
 [Skywallet](../../HardwareWallet/wiki)\
 [Skywallet Hardware Dev Kit](../../HardwareWalletDevKit/wiki)\
 [Antennas](../../Antennas/wiki)\
-Skyphone
+Skyphone\
+Network Switch 8Port
 ***
 **Other Projects**\
 [Anti-Fud-Campaign](https://www.skyfud.com/)\
