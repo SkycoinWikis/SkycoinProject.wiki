@@ -34,7 +34,7 @@ Network Switch 8Port
 [Meetups](#meetups)
 
 **Telegram Specials/Bots**\
-[skytipbot](https://t.me/skytipbot)\
+[skytipbot](https://t.me/skytipbot) (also bounties)\
 [skywagerbot](https://t.me/skywagerbot)\
 [skypalace](https://t.me/skycoinpalace)\
 [moojiebetbot](https://t.me/MoojieBetBot)
