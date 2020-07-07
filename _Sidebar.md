@@ -15,7 +15,7 @@
 [CXO 2.0](../../CXO2/wiki)\
 [dmsg](../../dmsg/wiki)\
 SkyDEX\
-KittiCash
+[KittiCash](https://kittycash.io/home)
 <!--[CXO](../../CXO/wiki)\-->
 ***
 [**Hardware**](./hardware)\
@@ -41,10 +41,8 @@ Network Switch 8Port
 ***
 **Merchandise & More**\
 [Logos, Wallpaper, ...](./brand)\
-Merchandise Shops\
-[$SKY Exchanges](../../Skycoin/wiki/exchanges)\
-$SCH Exchanges\
-Buy with $SKY / $SCH
+[$SKY / $SCH Exchanges](../../Skycoin/wiki/exchanges)\
+Buy with $SKY / $SCH(../../Skycoin/wiki/buywithsky)
 ***
 [**Media**](./#media)\
 [Videos](./videos)\
