@@ -42,7 +42,7 @@ Network Switch 8Port
 **Merchandise & More**\
 [Logos, Wallpaper, ...](./brand)\
 [$SKY / $SCH Exchanges](../../Skycoin/wiki/exchanges)\
-Buy with $SKY / $SCH(../../Skycoin/wiki/buywithsky)
+[Buy with $SKY / $SCH](../../Skycoin/wiki/buywithsky)
 ***
 [**Media**](./#media)\
 [Videos](./videos)\
