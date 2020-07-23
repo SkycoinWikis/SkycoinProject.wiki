@@ -54,4 +54,4 @@ Network Switch 8Port
 [**Website**](https://skycoincom)\
 [**Organisation & Contact**](mailto:contact@skycoin.com)
 ***
-![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=SkycoinWikis/SkycoinProject/wiki)]
+![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=SkycoinWikis/SkycoinProject/wiki)
