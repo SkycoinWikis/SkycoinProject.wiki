@@ -14,7 +14,7 @@ Here you will find everything that you will need to make merchandise products, s
 
 ## Brand Guidelines
 
-Download the Brand Guidelines from the official Website [here](https://downloads.skycoin.com/branding/Skycoin-Brand_Guidelines-v1.6.pdf)
+Download the brand guidelines from the official Website [here](https://downloads.skycoin.com/branding/Skycoin-Brand_Guidelines-v1.6.pdf)
 
 ## Skycoin Font
 
