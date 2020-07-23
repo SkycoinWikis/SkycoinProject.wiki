@@ -1,7 +1,7 @@
 ![Skycoin-Logo](../../Images/blob/master/Skycoin-Cloud-BB-Horizontal.png?raw=true)
 [**HOME**](./)
 ***
-[**Github-Repository**](https://githubcom/SkycoinProject)\
+[**Github-Repository**](https://github.com/SkycoinProject)\
 [**Roadmap**](https://github.com/orgs/SkycoinProject/projects)
 ***
 <!--[**Roadmap**](./Roadmap)\-->
