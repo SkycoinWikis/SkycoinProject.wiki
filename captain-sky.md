@@ -7,6 +7,8 @@ Here you can find a collection of all the Captain SKY - Comics.\
 **Isidore M'Buma** aka **Buma** aka **Yo** started these and hopefully will continue.\
 Check out his [Twitter](https://twitter.com/isidore_mbuma)
 
+![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/SkycoinWikis/SkycoinProject/wiki/captain-sky)
+
 ## #1 Captain SKY
 
 [![Comic #1](https://pbs.twimg.com/media/ECZt5URWwAAe_5I.jpg:large)](https://pbs.twimg.com/media/ECZt5URWwAAe_5I.jpg:large)
