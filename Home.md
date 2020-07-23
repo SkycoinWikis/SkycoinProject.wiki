@@ -1,6 +1,6 @@
 ![SkycoinProject](../../Images/blob/master/headers/skycoin.png?raw=true)
 
-# Welcome to the SkycoinProject wiki!
+# Welcome to the Skycoin wiki!
 Here you can find all you have to know about the projects and products of Skycoin.
 If you have further questions, you are always welcomed on [Telegram](https://t.me/Sykycoin) and [Reddit](https://www.reddit.com/r/skycoin/).
 
