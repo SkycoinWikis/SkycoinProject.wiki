@@ -14,15 +14,15 @@ Here you will find everything that you will need to make merchandise products, s
 
 ## Brand Guidelines
 
-Download the brand guidelines from the official Website [here](https://downloads.skycoin.com/branding/Skycoin-Brand_Guidelines-v1.6.pdf)
+Download the brand guidelines from https://downloads.skycoin.com/branding/Skycoin-Brand_Guidelines-v1.6.pdf
 
 ## Skycoin Font
 
-Download the official Skycoin font [here](https://downloads.skycoin.com/branding/Skycoin-Sans.zip)
+Download the official Skycoin font from https://downloads.skycoin.com/branding/Skycoin-Sans.zip
 
 ## Official Logos
 
-Download the official Skycoin logos [here](https://downloads.skycoin.com/branding/Skycoin-Logos.zip)
+Download the official Skycoin logos from https://downloads.skycoin.com/branding/Skycoin-Logos.zip
 
 ### Icon & Cloud
 
